@@ -1,0 +1,121 @@
+{
+  "dataset": {
+    "total_rows": 1500,
+    "train_rows": 1200,
+    "test_rows": 300,
+    "overall_churn_rate": 0.34
+  },
+  "best_model": "Logistic Regression",
+  "models": {
+    "Logistic Regression": {
+      "cv_roc_auc_mean": 0.8049,
+      "cv_roc_auc_std": 0.0347,
+      "test_accuracy": 0.75,
+      "test_precision": 0.6667,
+      "test_recall": 0.5294,
+      "test_f1": 0.5902,
+      "test_roc_auc": 0.7891,
+      "test_pr_auc": 0.6682,
+      "confusion_matrix": [
+        [
+          171,
+          27
+        ],
+        [
+          48,
+          54
+        ]
+      ]
+    },
+    "Random Forest": {
+      "cv_roc_auc_mean": 0.7873,
+      "cv_roc_auc_std": 0.0322,
+      "test_accuracy": 0.7067,
+      "test_precision": 0.5897,
+      "test_recall": 0.451,
+      "test_f1": 0.5111,
+      "test_roc_auc": 0.7464,
+      "test_pr_auc": 0.5668,
+      "confusion_matrix": [
+        [
+          166,
+          32
+        ],
+        [
+          56,
+          46
+        ]
+      ]
+    },
+    "Gradient Boosting": {
+      "cv_roc_auc_mean": 0.7758,
+      "cv_roc_auc_std": 0.0318,
+      "test_accuracy": 0.73,
+      "test_precision": 0.6265,
+      "test_recall": 0.5098,
+      "test_f1": 0.5622,
+      "test_roc_auc": 0.7507,
+      "test_pr_auc": 0.6112,
+      "confusion_matrix": [
+        [
+          167,
+          31
+        ],
+        [
+          50,
+          52
+        ]
+      ]
+    }
+  },
+  "top_features": [
+    {
+      "feature": "contract_type_Month-to-Month",
+      "importance": 1.21766
+    },
+    {
+      "feature": "contract_type_Two Year",
+      "importance": 0.97383
+    },
+    {
+      "feature": "tenure_months",
+      "importance": 0.55838
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 0.47927
+    },
+    {
+      "feature": "support_tickets_90d",
+      "importance": 0.39161
+    },
+    {
+      "feature": "avg_monthly_usage_gb",
+      "importance": 0.29704
+    },
+    {
+      "feature": "has_tech_support_Yes",
+      "importance": 0.28363
+    },
+    {
+      "feature": "has_tech_support_No",
+      "importance": 0.27869
+    },
+    {
+      "feature": "total_charges",
+      "importance": 0.26627
+    },
+    {
+      "feature": "contract_type_One Year",
+      "importance": 0.24877
+    },
+    {
+      "feature": "payment_method_Electronic Check",
+      "importance": 0.24028
+    },
+    {
+      "feature": "payment_method_Mailed Check",
+      "importance": 0.16564
+    }
+  ]
+}

@@ -1,0 +1,1501 @@
+customer_id,tenure_months,contract_type,monthly_charges,total_charges,avg_monthly_usage_gb,support_tickets_90d,payment_method,paperless_billing,has_tech_support,senior_citizen,churn
+CUST-10001,7,Month-to-Month,70.32,504.68,49.2,0,Credit Card,Yes,No,0,1
+CUST-10002,56,Month-to-Month,78.08,4620.09,48.2,1,Bank Transfer,Yes,Yes,0,1
+CUST-10003,48,Month-to-Month,64.62,2969.91,48.7,0,Credit Card,Yes,Yes,0,0
+CUST-10004,32,Month-to-Month,98.74,3063.47,,2,Credit Card,No,No,1,1
+CUST-10005,32,One Year,57.36,1930.77,56.4,2,Mailed Check,Yes,No,0,0
+CUST-10006,62,Month-to-Month,100.84,6350.08,65.1,0,Credit Card,Yes,No,0,0
+CUST-10007,7,Month-to-Month,68.65,453.91,36.6,0,Mailed Check,Yes,No,0,0
+CUST-10008,51,Two Year,57.06,2762.47,59.0,1,Bank Transfer,Yes,No,1,0
+CUST-10009,15,Month-to-Month,98.99,1535.71,56.0,4,Electronic Check,No,No,0,1
+CUST-10010,7,Month-to-Month,85.79,605.39,31.6,1,Credit Card,Yes,Yes,0,1
+CUST-10011,38,One Year,43.92,1682.06,43.4,1,Bank Transfer,No,No,0,0
+CUST-10012,71,Month-to-Month,64.59,4794.93,48.3,2,Mailed Check,Yes,No,0,0
+CUST-10013,53,Month-to-Month,83.66,4296.22,69.5,2,Credit Card,Yes,Yes,1,0
+CUST-10014,55,Month-to-Month,56.46,2978.76,57.4,1,Electronic Check,Yes,No,0,0
+CUST-10015,52,Two Year,89.55,4720.19,50.2,0,Credit Card,Yes,Yes,0,0
+CUST-10016,57,Month-to-Month,100.82,6010.46,46.8,1,Electronic Check,No,Yes,0,0
+CUST-10017,37,Month-to-Month,105.36,3788.5,57.9,1,Bank Transfer,Yes,Yes,1,1
+CUST-10018,10,Month-to-Month,88.75,906.81,59.3,5,Credit Card,Yes,No,0,1
+CUST-10019,61,Month-to-Month,51.12,2988.24,48.6,0,Bank Transfer,No,No,0,0
+CUST-10020,33,One Year,56.39,1787.61,46.8,2,Mailed Check,No,No,0,0
+CUST-10021,37,Month-to-Month,114.51,4441.01,59.3,2,Credit Card,No,No,0,1
+CUST-10022,27,One Year,74.76,1925.98,67.1,3,Credit Card,No,No,0,1
+CUST-10023,14,One Year,74.28,980.56,33.5,2,Bank Transfer,No,No,0,1
+CUST-10024,67,Two Year,60.75,4204.54,91.9,1,Bank Transfer,No,No,1,0
+CUST-10025,57,Month-to-Month,87.11,4883.35,66.7,0,Mailed Check,No,Yes,0,0
+CUST-10026,47,Two Year,74.3,3448.79,24.5,0,Electronic Check,Yes,No,0,0
+CUST-10027,29,One Year,47.29,1420.76,41.3,1,Credit Card,No,No,0,0
+CUST-10028,60,Month-to-Month,58.18,3356.73,56.8,2,Electronic Check,Yes,No,0,0
+CUST-10029,40,One Year,76.04,3096.47,40.6,1,Mailed Check,No,Yes,0,0
+CUST-10030,32,Two Year,39.55,1237.28,5.0,3,Bank Transfer,No,No,0,0
+CUST-10031,33,Month-to-Month,72.46,2277.63,25.6,1,Credit Card,Yes,No,0,0
+CUST-10032,17,Two Year,79.47,1381.39,59.7,2,Electronic Check,No,Yes,0,0
+CUST-10033,7,Month-to-Month,94.65,648.13,19.0,3,Electronic Check,No,No,0,1
+CUST-10034,40,One Year,63.05,2632.95,14.1,0,Bank Transfer,Yes,Yes,0,0
+CUST-10035,64,Two Year,76.32,5130.09,58.4,0,Electronic Check,Yes,Yes,0,0
+CUST-10036,5,Month-to-Month,68.76,358.2,40.6,1,Electronic Check,No,Yes,0,0
+CUST-10037,62,Two Year,51.84,3145.56,25.2,3,Mailed Check,No,No,0,0
+CUST-10038,60,Month-to-Month,125.0,7262.92,54.9,3,Bank Transfer,Yes,No,0,1
+CUST-10039,20,Two Year,57.03,1194.36,11.5,1,Electronic Check,Yes,Yes,0,0
+CUST-10040,46,One Year,63.53,2905.88,52.9,1,Electronic Check,No,No,1,0
+CUST-10041,12,Month-to-Month,52.64,647.43,23.3,0,Mailed Check,Yes,Yes,0,0
+CUST-10042,55,Month-to-Month,64.53,3688.49,32.9,1,Bank Transfer,Yes,No,0,0
+CUST-10043,51,Month-to-Month,72.15,3581.49,53.2,2,Credit Card,Yes,No,0,0
+CUST-10044,26,Month-to-Month,66.38,1646.99,39.1,1,Electronic Check,Yes,No,0,0
+CUST-10045,5,Month-to-Month,75.71,384.22,33.4,1,Electronic Check,Yes,No,0,1
+CUST-10046,70,Month-to-Month,108.0,7641.82,19.0,2,Electronic Check,No,No,0,1
+CUST-10047,33,Month-to-Month,98.45,3159.26,62.8,3,Bank Transfer,No,No,0,0
+CUST-10048,65,Month-to-Month,73.14,4802.42,48.2,1,Electronic Check,No,Yes,0,0
+CUST-10049,49,One Year,77.38,3923.73,37.7,0,Electronic Check,Yes,Yes,0,0
+CUST-10050,57,One Year,65.73,3679.18,23.3,0,Bank Transfer,Yes,Yes,0,0
+CUST-10051,55,One Year,79.29,4226.1,49.0,0,Mailed Check,Yes,No,0,0
+CUST-10052,15,Month-to-Month,44.92,691.99,46.3,3,Bank Transfer,Yes,No,0,1
+CUST-10053,27,Two Year,67.35,1880.83,46.5,2,Credit Card,Yes,No,0,0
+CUST-10054,34,One Year,79.75,2859.32,81.7,1,Credit Card,Yes,Yes,0,0
+CUST-10055,36,Month-to-Month,32.33,1114.66,46.4,1,Credit Card,Yes,Yes,1,1
+CUST-10056,4,Month-to-Month,61.16,256.07,40.3,0,Electronic Check,Yes,No,0,0
+CUST-10057,40,One Year,42.77,1765.22,50.7,3,Credit Card,No,No,0,0
+CUST-10058,12,Month-to-Month,89.22,1096.58,53.2,5,Credit Card,No,Yes,1,1
+CUST-10059,54,Month-to-Month,66.72,3522.05,45.3,2,Credit Card,No,Yes,0,0
+CUST-10060,50,Two Year,45.14,2127.59,62.7,2,Mailed Check,No,Yes,0,0
+CUST-10061,67,Month-to-Month,89.09,5974.44,34.2,1,Mailed Check,Yes,No,0,0
+CUST-10062,54,Month-to-Month,67.57,3554.98,45.1,1,Electronic Check,Yes,Yes,0,0
+CUST-10063,27,Two Year,65.8,1731.79,67.8,0,Credit Card,Yes,Yes,0,0
+CUST-10064,70,One Year,67.66,4978.96,50.9,1,Electronic Check,Yes,No,0,0
+CUST-10065,30,Month-to-Month,51.66,1485.26,31.7,2,Credit Card,Yes,Yes,0,1
+CUST-10066,24,Two Year,61.65,1556.7,8.5,0,Electronic Check,Yes,Yes,0,0
+CUST-10067,66,Two Year,44.5,2938.34,5.0,2,Electronic Check,Yes,Yes,0,0
+CUST-10068,27,One Year,67.38,1893.11,86.1,3,Bank Transfer,Yes,No,0,1
+CUST-10069,6,One Year,64.87,379.11,49.9,2,Credit Card,No,Yes,0,0
+CUST-10070,34,Month-to-Month,61.69,2131.17,30.9,2,Mailed Check,No,Yes,1,0
+CUST-10071,58,Month-to-Month,100.49,5868.0,63.2,2,Electronic Check,No,Yes,0,1
+CUST-10072,14,One Year,78.96,1161.71,29.7,1,Electronic Check,No,No,1,1
+CUST-10073,34,Month-to-Month,98.53,3221.1,48.9,2,Credit Card,Yes,No,0,1
+CUST-10074,10,One Year,67.04,646.63,25.6,1,Electronic Check,Yes,Yes,0,1
+CUST-10075,50,Two Year,65.02,3426.15,15.5,1,Electronic Check,No,Yes,0,0
+CUST-10076,35,Month-to-Month,63.62,2119.27,5.0,0,Mailed Check,Yes,Yes,0,1
+CUST-10077,24,One Year,75.71,1846.41,15.5,0,Electronic Check,Yes,No,0,0
+CUST-10078,17,Month-to-Month,72.22,1163.0,66.7,2,Electronic Check,Yes,No,1,0
+CUST-10079,41,Two Year,51.73,2013.27,19.4,2,Credit Card,No,No,0,0
+CUST-10080,49,Month-to-Month,58.69,2909.34,52.2,0,Credit Card,No,Yes,0,0
+CUST-10081,68,One Year,72.47,4958.34,65.5,0,Credit Card,Yes,No,0,0
+CUST-10082,32,One Year,63.95,2064.33,43.7,0,Credit Card,No,No,0,0
+CUST-10083,12,Month-to-Month,57.11,683.15,35.0,0,Bank Transfer,Yes,Yes,0,0
+CUST-10084,60,One Year,55.76,3442.9,43.2,3,Electronic Check,Yes,Yes,1,0
+CUST-10085,46,One Year,46.21,2251.21,28.8,1,Credit Card,Yes,Yes,0,0
+CUST-10086,51,One Year,72.45,3595.53,70.4,0,Bank Transfer,Yes,No,0,0
+CUST-10087,8,One Year,64.18,502.56,81.0,2,Mailed Check,No,No,0,1
+CUST-10088,23,Two Year,55.65,1252.77,69.5,1,Credit Card,Yes,No,0,0
+CUST-10089,56,Month-to-Month,84.59,4886.69,7.6,0,Credit Card,No,No,1,0
+CUST-10090,60,Month-to-Month,93.64,5515.93,45.0,1,Electronic Check,Yes,Yes,1,1
+CUST-10091,32,Month-to-Month,52.83,1726.41,39.6,0,Electronic Check,No,Yes,0,0
+CUST-10092,58,Two Year,46.64,2687.55,46.6,0,Electronic Check,No,Yes,1,0
+CUST-10093,61,One Year,43.4,2681.65,5.0,3,Bank Transfer,No,No,0,0
+CUST-10094,28,Month-to-Month,71.61,2084.24,11.2,1,Electronic Check,Yes,No,0,1
+CUST-10095,65,Month-to-Month,83.99,5468.56,76.5,1,Bank Transfer,No,Yes,0,0
+CUST-10096,21,Two Year,51.04,1068.65,27.7,0,Electronic Check,Yes,Yes,0,0
+CUST-10097,18,Month-to-Month,83.06,1453.27,20.3,6,Mailed Check,No,No,0,1
+CUST-10098,50,One Year,89.91,4504.08,30.4,0,Bank Transfer,No,No,0,0
+CUST-10099,46,Month-to-Month,62.76,2804.65,50.8,1,Electronic Check,Yes,No,0,1
+CUST-10100,11,Two Year,63.95,732.45,26.9,3,Electronic Check,Yes,Yes,1,1
+CUST-10101,60,Month-to-Month,82.3,4872.15,54.6,1,Electronic Check,Yes,No,1,1
+CUST-10102,15,Month-to-Month,57.66,826.41,21.6,1,Mailed Check,Yes,No,0,0
+CUST-10103,58,Two Year,39.95,2244.8,5.0,3,Electronic Check,Yes,No,0,0
+CUST-10104,1,Two Year,51.62,51.83,67.6,1,Credit Card,Yes,No,0,1
+CUST-10105,58,Month-to-Month,76.64,4667.17,55.8,2,Credit Card,Yes,No,0,0
+CUST-10106,57,Month-to-Month,72.43,4029.7,39.7,3,Bank Transfer,Yes,No,0,0
+CUST-10107,57,One Year,63.37,3509.96,32.8,0,Credit Card,No,No,0,0
+CUST-10108,48,Two Year,105.98,5030.0,87.4,2,Credit Card,Yes,Yes,0,0
+CUST-10109,34,Month-to-Month,55.19,1981.79,52.1,0,Mailed Check,No,Yes,0,0
+CUST-10110,51,Month-to-Month,88.72,4712.16,75.0,2,Electronic Check,Yes,No,0,1
+CUST-10111,20,One Year,55.25,1058.55,28.7,0,Bank Transfer,Yes,No,0,0
+CUST-10112,57,One Year,68.34,3948.55,45.9,0,Electronic Check,Yes,Yes,1,0
+CUST-10113,41,Two Year,37.78,1603.23,42.3,0,Credit Card,No,Yes,0,0
+CUST-10114,34,One Year,79.25,2781.16,37.7,0,Mailed Check,Yes,No,0,0
+CUST-10115,37,Month-to-Month,51.48,1902.21,37.1,1,Bank Transfer,No,No,0,0
+CUST-10116,41,Two Year,53.39,2249.89,28.0,2,Bank Transfer,Yes,No,0,0
+CUST-10117,3,Two Year,74.38,225.38,55.0,3,Electronic Check,Yes,No,0,1
+CUST-10118,11,Two Year,49.49,524.89,11.9,1,Credit Card,Yes,No,0,0
+CUST-10119,18,Month-to-Month,70.13,1195.09,57.0,1,Credit Card,No,No,0,0
+CUST-10120,9,Month-to-Month,74.16,656.99,53.2,0,Credit Card,Yes,Yes,0,1
+CUST-10121,32,One Year,84.26,2554.58,46.4,0,Credit Card,Yes,Yes,0,0
+CUST-10122,49,Month-to-Month,53.72,2599.12,48.8,0,Electronic Check,Yes,No,0,0
+CUST-10123,48,Two Year,58.81,2934.29,34.3,2,Electronic Check,Yes,Yes,0,0
+CUST-10124,34,Month-to-Month,73.13,2589.15,33.2,2,Electronic Check,Yes,No,0,0
+CUST-10125,62,One Year,42.11,2464.85,46.6,1,Credit Card,No,No,0,0
+CUST-10126,41,Two Year,54.76,2129.18,51.9,4,Electronic Check,Yes,No,0,0
+CUST-10127,6,Month-to-Month,80.18,490.89,38.9,3,Mailed Check,Yes,Yes,0,1
+CUST-10128,56,Month-to-Month,46.96,2629.76,25.6,0,Credit Card,No,No,0,1
+CUST-10129,42,One Year,64.38,2590.19,39.9,0,Electronic Check,Yes,Yes,0,0
+CUST-10130,46,One Year,82.31,3925.08,38.8,0,Bank Transfer,Yes,No,0,0
+CUST-10131,41,Month-to-Month,73.75,2920.88,77.3,3,Bank Transfer,No,Yes,0,0
+CUST-10132,40,One Year,36.69,1393.31,40.2,1,Electronic Check,No,No,0,0
+CUST-10133,7,Two Year,66.27,,44.5,4,Electronic Check,No,No,0,1
+CUST-10134,41,Month-to-Month,56.74,2356.52,22.2,0,Electronic Check,Yes,Yes,0,1
+CUST-10135,58,Month-to-Month,87.89,5033.05,66.5,0,Electronic Check,No,Yes,1,1
+CUST-10136,22,Month-to-Month,79.6,1791.7,36.6,1,Bank Transfer,Yes,No,1,1
+CUST-10137,44,Month-to-Month,86.81,4008.2,38.3,1,Mailed Check,No,Yes,0,0
+CUST-10138,3,Month-to-Month,106.72,302.26,73.8,2,Electronic Check,No,Yes,0,1
+CUST-10139,26,Month-to-Month,86.11,2273.16,58.9,3,Bank Transfer,No,No,0,0
+CUST-10140,32,One Year,102.57,3171.23,6.8,2,Electronic Check,Yes,No,0,1
+CUST-10141,71,Month-to-Month,95.91,6788.48,51.4,0,Credit Card,Yes,No,0,0
+CUST-10142,16,Two Year,49.59,786.2,40.9,2,Bank Transfer,No,Yes,0,0
+CUST-10143,20,Month-to-Month,78.94,1557.96,41.8,2,Credit Card,Yes,No,0,1
+CUST-10144,30,Month-to-Month,52.72,1522.83,42.7,1,Electronic Check,Yes,No,0,0
+CUST-10145,72,One Year,63.01,4701.48,6.9,3,Credit Card,No,No,0,0
+CUST-10146,62,Two Year,59.46,3633.22,5.0,2,Mailed Check,No,Yes,0,0
+CUST-10147,3,Month-to-Month,82.63,259.41,30.4,1,Electronic Check,Yes,Yes,1,1
+CUST-10148,17,Month-to-Month,45.36,757.67,42.5,1,Electronic Check,Yes,Yes,0,1
+CUST-10149,60,Month-to-Month,84.95,5304.78,5.0,2,Electronic Check,Yes,No,0,1
+CUST-10150,5,One Year,63.48,319.09,26.3,2,Credit Card,Yes,Yes,1,1
+CUST-10151,62,Month-to-Month,99.03,6055.59,17.2,4,Credit Card,Yes,No,0,1
+CUST-10152,21,Month-to-Month,69.66,1498.68,40.5,0,Bank Transfer,No,Yes,0,0
+CUST-10153,67,Month-to-Month,55.77,3865.12,79.7,0,Bank Transfer,No,Yes,0,1
+CUST-10154,22,Month-to-Month,77.36,1698.38,43.7,1,Mailed Check,Yes,Yes,0,1
+CUST-10155,32,Two Year,69.46,2202.83,43.2,2,Bank Transfer,Yes,No,0,0
+CUST-10156,48,One Year,58.64,2840.87,58.3,2,Electronic Check,No,No,0,0
+CUST-10157,10,Month-to-Month,76.01,767.87,48.0,0,Credit Card,No,Yes,0,0
+CUST-10158,41,Month-to-Month,73.27,2977.21,42.3,0,Electronic Check,No,Yes,0,0
+CUST-10159,37,Month-to-Month,86.65,3305.18,69.9,1,Electronic Check,Yes,Yes,1,0
+CUST-10160,57,Month-to-Month,57.91,3261.15,50.7,2,Mailed Check,No,No,0,0
+CUST-10161,72,One Year,74.37,,52.8,2,Bank Transfer,Yes,Yes,0,0
+CUST-10162,48,Two Year,34.99,1700.75,30.5,2,Mailed Check,Yes,No,0,1
+CUST-10163,30,Two Year,84.34,2678.02,43.6,0,Credit Card,No,Yes,0,0
+CUST-10164,30,Two Year,84.53,2463.07,68.9,4,Credit Card,Yes,Yes,0,0
+CUST-10165,31,Two Year,44.13,1324.03,29.7,1,Credit Card,Yes,No,0,0
+CUST-10166,59,Two Year,47.09,2670.59,62.1,0,Electronic Check,Yes,No,1,0
+CUST-10167,24,Month-to-Month,53.43,1311.47,18.8,0,Electronic Check,Yes,Yes,0,0
+CUST-10168,13,Month-to-Month,64.86,838.03,72.4,2,Credit Card,Yes,No,0,1
+CUST-10169,25,Month-to-Month,59.73,1473.29,51.3,2,Electronic Check,No,Yes,0,1
+CUST-10170,2,One Year,76.97,148.47,28.6,1,Mailed Check,Yes,Yes,0,0
+CUST-10171,8,Month-to-Month,92.31,773.14,63.5,1,Electronic Check,Yes,Yes,0,1
+CUST-10172,7,Two Year,62.69,435.84,29.9,1,Electronic Check,No,No,0,0
+CUST-10173,56,One Year,61.46,3486.24,43.2,1,Bank Transfer,Yes,No,0,0
+CUST-10174,53,One Year,83.69,4229.33,40.6,0,Electronic Check,No,Yes,0,0
+CUST-10175,51,Month-to-Month,63.89,3105.1,40.7,1,Mailed Check,Yes,No,0,0
+CUST-10176,34,Month-to-Month,77.89,2510.77,67.1,2,Bank Transfer,Yes,No,0,1
+CUST-10177,52,Month-to-Month,84.14,4305.63,60.8,2,Electronic Check,Yes,No,0,0
+CUST-10178,12,Two Year,59.58,712.63,19.3,1,Bank Transfer,No,No,1,1
+CUST-10179,65,One Year,44.49,2803.21,15.2,1,Bank Transfer,Yes,No,0,1
+CUST-10180,37,One Year,64.67,2349.63,49.1,3,Bank Transfer,No,No,1,0
+CUST-10181,68,Month-to-Month,73.06,4673.73,53.4,6,Bank Transfer,Yes,Yes,0,0
+CUST-10182,11,Month-to-Month,70.67,763.48,32.2,3,Bank Transfer,Yes,No,0,1
+CUST-10183,36,Month-to-Month,68.33,2347.46,76.7,2,Credit Card,Yes,No,0,1
+CUST-10184,51,One Year,56.07,2732.05,56.9,1,Electronic Check,Yes,No,0,0
+CUST-10185,36,One Year,56.09,1899.18,28.1,0,Bank Transfer,Yes,No,0,0
+CUST-10186,33,Month-to-Month,79.57,2687.69,34.4,1,Mailed Check,Yes,Yes,0,1
+CUST-10187,12,Two Year,53.5,675.23,35.2,1,Credit Card,Yes,No,1,0
+CUST-10188,28,Month-to-Month,58.02,1648.25,34.7,0,Bank Transfer,No,Yes,0,0
+CUST-10189,18,Two Year,58.94,1009.51,66.8,1,Credit Card,Yes,No,0,0
+CUST-10190,22,Month-to-Month,102.49,2387.27,76.6,3,Bank Transfer,Yes,Yes,0,0
+CUST-10191,50,Month-to-Month,78.74,4161.69,49.3,0,Mailed Check,Yes,Yes,0,0
+CUST-10192,46,Two Year,25.65,1175.4,43.5,2,Electronic Check,Yes,No,0,0
+CUST-10193,44,Month-to-Month,80.04,3356.04,65.5,2,Electronic Check,Yes,No,0,1
+CUST-10194,27,Month-to-Month,55.54,1539.3,41.6,0,Credit Card,Yes,No,0,0
+CUST-10195,70,Month-to-Month,99.56,,63.9,1,Credit Card,Yes,No,0,0
+CUST-10196,7,Month-to-Month,79.36,574.1,60.7,1,Credit Card,No,Yes,0,1
+CUST-10197,25,One Year,59.83,1518.04,51.7,2,Electronic Check,Yes,No,0,1
+CUST-10198,9,Two Year,75.28,686.53,31.8,1,Credit Card,Yes,Yes,0,0
+CUST-10199,25,Two Year,65.97,1743.83,30.5,4,Credit Card,No,No,0,1
+CUST-10200,70,Month-to-Month,99.61,6615.52,50.1,2,Credit Card,Yes,No,1,0
+CUST-10201,27,One Year,44.33,1146.58,22.4,0,Bank Transfer,Yes,Yes,0,0
+CUST-10202,66,Month-to-Month,78.8,5407.26,19.1,2,Bank Transfer,No,No,1,0
+CUST-10203,36,Month-to-Month,86.33,2975.53,64.7,0,Bank Transfer,No,No,0,0
+CUST-10204,51,Month-to-Month,62.67,3151.41,49.9,1,Bank Transfer,No,Yes,0,0
+CUST-10205,33,Two Year,54.63,1755.52,13.3,1,Credit Card,Yes,No,0,0
+CUST-10206,20,Two Year,76.35,1479.99,42.9,3,Credit Card,Yes,No,0,0
+CUST-10207,56,One Year,80.51,4251.96,45.5,2,Credit Card,No,Yes,0,0
+CUST-10208,70,Month-to-Month,80.55,5683.33,52.8,1,Electronic Check,No,No,0,0
+CUST-10209,19,Month-to-Month,75.18,1411.49,25.7,0,Electronic Check,Yes,Yes,0,1
+CUST-10210,57,One Year,81.63,4681.72,22.5,1,Credit Card,Yes,Yes,1,0
+CUST-10211,19,One Year,78.79,1461.89,59.0,1,Mailed Check,Yes,No,0,1
+CUST-10212,52,Month-to-Month,80.67,4417.06,18.6,1,Bank Transfer,Yes,Yes,0,0
+CUST-10213,57,Month-to-Month,100.07,5766.52,,0,Electronic Check,No,Yes,0,0
+CUST-10214,33,Month-to-Month,54.77,1907.44,33.6,2,Credit Card,Yes,No,0,1
+CUST-10215,54,Two Year,23.75,1259.42,26.8,2,Electronic Check,Yes,Yes,0,0
+CUST-10216,20,Month-to-Month,88.0,1654.88,56.9,1,Bank Transfer,Yes,No,0,1
+CUST-10217,6,Two Year,68.11,422.45,76.8,1,Bank Transfer,Yes,No,0,0
+CUST-10218,7,Month-to-Month,84.27,613.06,18.5,1,Credit Card,Yes,Yes,0,1
+CUST-10219,33,One Year,56.41,1762.95,58.3,2,Credit Card,Yes,No,0,0
+CUST-10220,65,Month-to-Month,87.05,5743.37,5.0,2,Electronic Check,Yes,Yes,0,0
+CUST-10221,10,Month-to-Month,96.36,982.22,82.6,1,Credit Card,No,No,0,1
+CUST-10222,33,Month-to-Month,70.47,2226.65,5.0,0,Mailed Check,Yes,Yes,0,0
+CUST-10223,51,Month-to-Month,58.13,2983.32,90.1,2,Bank Transfer,Yes,No,0,0
+CUST-10224,15,Two Year,69.91,1016.33,37.7,3,Credit Card,Yes,Yes,1,0
+CUST-10225,52,Month-to-Month,88.82,4350.64,77.9,3,Credit Card,Yes,No,0,1
+CUST-10226,23,One Year,34.72,833.72,54.8,0,Electronic Check,Yes,Yes,0,0
+CUST-10227,59,Month-to-Month,83.26,4907.44,41.4,3,Electronic Check,Yes,Yes,1,1
+CUST-10228,42,Month-to-Month,72.14,3132.3,39.1,1,Electronic Check,Yes,No,0,1
+CUST-10229,40,One Year,68.36,2807.54,28.2,1,Credit Card,Yes,No,0,0
+CUST-10230,13,Month-to-Month,72.76,1001.92,62.2,0,Mailed Check,No,No,0,0
+CUST-10231,34,Two Year,55.37,1868.56,31.9,0,Credit Card,Yes,Yes,1,0
+CUST-10232,62,Two Year,41.24,,19.1,1,Electronic Check,Yes,Yes,1,0
+CUST-10233,2,One Year,67.73,131.91,55.5,2,Electronic Check,Yes,Yes,0,1
+CUST-10234,55,Month-to-Month,89.72,5008.71,34.5,1,Electronic Check,Yes,Yes,0,1
+CUST-10235,36,Month-to-Month,64.29,2310.58,36.9,2,Bank Transfer,Yes,No,0,0
+CUST-10236,52,Two Year,33.56,1793.03,34.9,2,Credit Card,Yes,No,0,0
+CUST-10237,48,Month-to-Month,72.54,3421.97,33.5,1,Bank Transfer,Yes,No,0,0
+CUST-10238,32,Month-to-Month,104.18,3186.08,47.6,1,Bank Transfer,Yes,Yes,0,1
+CUST-10239,23,Month-to-Month,68.47,1643.3,75.7,0,Electronic Check,No,Yes,0,1
+CUST-10240,46,Two Year,48.69,2327.91,34.0,0,Credit Card,No,No,0,0
+CUST-10241,11,One Year,62.78,678.23,35.8,0,Mailed Check,No,Yes,0,0
+CUST-10242,43,One Year,60.84,2675.88,38.8,2,Credit Card,Yes,No,0,1
+CUST-10243,7,Two Year,54.34,380.03,49.1,1,Electronic Check,Yes,Yes,1,0
+CUST-10244,47,Month-to-Month,71.2,3451.2,25.2,4,Mailed Check,Yes,Yes,0,1
+CUST-10245,46,Two Year,37.36,1695.9,42.6,2,Mailed Check,Yes,No,0,0
+CUST-10246,7,Month-to-Month,68.08,478.6,49.9,0,Credit Card,Yes,Yes,1,1
+CUST-10247,55,One Year,63.83,3324.37,7.6,2,Credit Card,Yes,No,0,0
+CUST-10248,30,Month-to-Month,65.23,1880.56,79.7,1,Electronic Check,Yes,Yes,0,0
+CUST-10249,57,Two Year,63.95,3768.4,72.6,0,Bank Transfer,Yes,Yes,1,0
+CUST-10250,3,Month-to-Month,81.66,241.5,33.6,0,Credit Card,Yes,Yes,0,0
+CUST-10251,13,Month-to-Month,50.85,624.17,16.3,1,Electronic Check,No,Yes,0,0
+CUST-10252,36,Month-to-Month,85.35,2950.05,55.4,4,Bank Transfer,Yes,No,1,1
+CUST-10253,14,Month-to-Month,50.56,700.33,10.2,1,Mailed Check,No,Yes,0,1
+CUST-10254,24,Month-to-Month,87.31,2150.23,78.8,3,Bank Transfer,Yes,No,0,1
+CUST-10255,48,One Year,67.64,3193.53,35.3,5,Electronic Check,Yes,No,1,1
+CUST-10256,11,Month-to-Month,76.15,862.3,80.1,1,Electronic Check,Yes,Yes,0,0
+CUST-10257,49,Two Year,64.84,3313.67,27.2,1,Mailed Check,Yes,Yes,0,0
+CUST-10258,8,Month-to-Month,78.2,613.67,46.1,0,Mailed Check,Yes,Yes,0,1
+CUST-10259,13,One Year,36.88,496.72,59.3,2,Credit Card,Yes,No,0,0
+CUST-10260,43,Month-to-Month,61.47,2524.86,36.0,3,Bank Transfer,Yes,No,0,1
+CUST-10261,58,One Year,72.96,4188.66,52.0,0,Credit Card,Yes,Yes,0,1
+CUST-10262,13,One Year,71.05,879.04,67.7,3,Credit Card,Yes,No,1,1
+CUST-10263,22,Month-to-Month,84.63,1761.88,39.5,1,Electronic Check,No,No,0,1
+CUST-10264,67,Two Year,34.48,2189.44,7.8,0,Electronic Check,Yes,Yes,0,0
+CUST-10265,72,Month-to-Month,112.28,7700.73,31.1,0,Electronic Check,Yes,Yes,0,1
+CUST-10266,42,Month-to-Month,85.51,3736.11,62.6,0,Bank Transfer,Yes,No,1,1
+CUST-10267,33,One Year,56.96,1889.53,48.7,0,Electronic Check,Yes,Yes,0,0
+CUST-10268,25,Two Year,39.35,1036.56,56.0,1,Electronic Check,Yes,Yes,0,0
+CUST-10269,45,Month-to-Month,42.6,1925.74,30.4,1,Credit Card,Yes,Yes,0,0
+CUST-10270,43,Month-to-Month,88.14,3848.56,23.2,2,Electronic Check,No,No,0,1
+CUST-10271,22,Two Year,61.03,1291.82,5.0,1,Electronic Check,Yes,No,1,0
+CUST-10272,2,One Year,113.04,227.18,117.9,1,Credit Card,Yes,Yes,1,0
+CUST-10273,11,Two Year,52.94,574.32,50.1,2,Credit Card,Yes,No,0,1
+CUST-10274,70,One Year,62.0,4564.69,,0,Credit Card,No,No,0,0
+CUST-10275,31,One Year,41.22,1344.36,41.0,0,Mailed Check,No,Yes,0,0
+CUST-10276,35,Month-to-Month,91.56,3088.66,24.4,0,Electronic Check,No,No,0,1
+CUST-10277,34,Two Year,68.86,2374.99,29.2,1,Mailed Check,No,Yes,0,0
+CUST-10278,57,Month-to-Month,116.42,6745.97,96.6,2,Mailed Check,No,Yes,0,0
+CUST-10279,5,One Year,56.81,286.18,54.1,0,Bank Transfer,Yes,No,0,0
+CUST-10280,6,Month-to-Month,105.39,603.83,42.6,2,Bank Transfer,No,No,1,1
+CUST-10281,20,One Year,57.11,1163.31,16.5,0,Credit Card,Yes,Yes,0,0
+CUST-10282,36,One Year,41.58,1550.6,25.2,2,Bank Transfer,Yes,No,0,0
+CUST-10283,49,Month-to-Month,97.0,4664.72,48.6,3,Bank Transfer,No,No,0,1
+CUST-10284,36,Two Year,75.98,2740.06,88.6,1,Electronic Check,Yes,Yes,0,0
+CUST-10285,32,Month-to-Month,48.04,1466.5,34.0,1,Mailed Check,Yes,No,0,0
+CUST-10286,68,One Year,72.94,5216.26,22.7,4,Credit Card,Yes,No,0,0
+CUST-10287,12,Month-to-Month,96.32,1101.68,53.5,0,Bank Transfer,Yes,Yes,0,1
+CUST-10288,42,Month-to-Month,75.44,3057.6,52.7,1,Credit Card,No,No,0,1
+CUST-10289,40,Month-to-Month,53.95,2105.81,14.3,0,Electronic Check,Yes,Yes,1,1
+CUST-10290,35,Month-to-Month,65.45,2380.31,52.0,1,Credit Card,No,Yes,1,0
+CUST-10291,59,Month-to-Month,43.22,2611.38,60.3,0,Credit Card,Yes,No,0,0
+CUST-10292,20,One Year,75.95,1429.14,50.4,3,Credit Card,No,No,0,1
+CUST-10293,69,One Year,85.06,5646.27,34.8,2,Electronic Check,Yes,No,0,0
+CUST-10294,24,One Year,60.99,1507.7,31.8,3,Electronic Check,No,No,0,1
+CUST-10295,40,Month-to-Month,60.81,2404.33,9.1,2,Credit Card,Yes,No,1,1
+CUST-10296,38,Month-to-Month,50.32,1803.45,35.9,0,Credit Card,Yes,Yes,1,1
+CUST-10297,62,Month-to-Month,80.29,5255.1,55.3,1,Mailed Check,Yes,No,0,0
+CUST-10298,32,One Year,58.95,1807.45,23.7,2,Electronic Check,Yes,No,0,1
+CUST-10299,21,Two Year,43.74,919.69,75.1,2,Electronic Check,Yes,No,0,0
+CUST-10300,2,Month-to-Month,53.18,103.15,55.5,6,Electronic Check,No,No,0,1
+CUST-10301,27,One Year,71.96,1998.29,10.3,0,Credit Card,No,Yes,1,0
+CUST-10302,60,Month-to-Month,33.02,2046.99,5.0,1,Credit Card,No,Yes,0,0
+CUST-10303,1,Month-to-Month,36.68,36.23,14.2,0,Bank Transfer,Yes,Yes,0,1
+CUST-10304,65,Month-to-Month,108.37,7177.99,90.4,0,Mailed Check,Yes,Yes,0,0
+CUST-10305,40,Month-to-Month,113.5,4762.86,,3,Electronic Check,No,No,0,0
+CUST-10306,11,One Year,67.43,769.75,77.1,0,Bank Transfer,No,No,0,0
+CUST-10307,22,Two Year,48.77,1061.98,38.3,0,Electronic Check,Yes,Yes,1,0
+CUST-10308,40,Month-to-Month,70.63,2805.36,41.5,1,Electronic Check,No,Yes,0,0
+CUST-10309,23,One Year,65.3,1571.63,18.9,2,Credit Card,Yes,No,0,1
+CUST-10310,8,One Year,72.23,545.55,53.3,1,Electronic Check,No,Yes,0,1
+CUST-10311,48,Two Year,35.85,1622.26,29.6,1,Credit Card,No,No,0,0
+CUST-10312,49,One Year,65.88,3114.15,39.4,1,Bank Transfer,No,Yes,0,0
+CUST-10313,9,Month-to-Month,65.76,615.11,76.4,3,Bank Transfer,Yes,Yes,0,1
+CUST-10314,21,One Year,84.43,1699.25,48.0,2,Credit Card,Yes,Yes,0,0
+CUST-10315,18,Month-to-Month,81.28,1425.34,76.1,2,Credit Card,Yes,No,0,0
+CUST-10316,48,Two Year,40.14,1956.56,5.0,1,Credit Card,No,Yes,0,0
+CUST-10317,53,Month-to-Month,84.13,4289.94,104.2,1,Electronic Check,Yes,No,0,0
+CUST-10318,53,One Year,67.7,3503.33,37.2,0,Electronic Check,No,Yes,1,0
+CUST-10319,68,Month-to-Month,78.29,5302.58,62.5,0,Bank Transfer,No,Yes,0,0
+CUST-10320,56,Month-to-Month,100.91,5466.59,73.6,0,Mailed Check,Yes,No,0,0
+CUST-10321,24,Two Year,52.6,1336.99,29.5,0,Electronic Check,Yes,Yes,0,0
+CUST-10322,8,One Year,35.32,271.15,49.7,0,Credit Card,No,Yes,0,0
+CUST-10323,45,Month-to-Month,43.74,2050.95,53.7,3,Bank Transfer,Yes,No,0,0
+CUST-10324,66,Two Year,71.72,4716.54,31.8,0,Bank Transfer,Yes,No,0,0
+CUST-10325,71,Two Year,46.58,3159.99,23.3,1,Credit Card,Yes,Yes,0,1
+CUST-10326,17,Month-to-Month,110.62,1794.45,60.6,0,Credit Card,Yes,Yes,0,1
+CUST-10327,18,One Year,96.92,1744.62,52.6,3,Bank Transfer,No,No,0,1
+CUST-10328,3,Month-to-Month,74.27,218.89,74.9,2,Mailed Check,Yes,No,1,1
+CUST-10329,11,One Year,53.79,572.85,53.9,3,Electronic Check,Yes,No,0,1
+CUST-10330,40,Month-to-Month,61.87,2611.09,41.2,1,Mailed Check,Yes,No,1,1
+CUST-10331,40,Month-to-Month,72.17,2874.11,58.4,2,Electronic Check,Yes,No,0,0
+CUST-10332,27,Two Year,43.86,1245.16,5.0,1,Bank Transfer,Yes,Yes,1,0
+CUST-10333,23,Two Year,75.55,1667.59,35.1,0,Electronic Check,No,Yes,0,1
+CUST-10334,60,Two Year,45.93,2651.12,42.8,2,Electronic Check,Yes,No,0,0
+CUST-10335,34,Two Year,72.64,2498.22,68.7,1,Electronic Check,Yes,No,0,0
+CUST-10336,59,One Year,52.02,2984.42,43.2,3,Credit Card,No,No,0,0
+CUST-10337,70,One Year,64.21,4324.77,72.6,2,Electronic Check,Yes,No,0,0
+CUST-10338,23,One Year,68.53,1499.53,62.3,0,Electronic Check,Yes,Yes,0,0
+CUST-10339,15,Month-to-Month,71.94,,36.4,3,Credit Card,Yes,No,0,0
+CUST-10340,69,Month-to-Month,55.14,3920.25,37.5,2,Credit Card,Yes,No,0,1
+CUST-10341,46,Month-to-Month,84.7,3794.35,58.8,2,Bank Transfer,Yes,No,0,0
+CUST-10342,21,One Year,95.38,2117.97,45.4,3,Mailed Check,No,No,0,1
+CUST-10343,45,Month-to-Month,63.91,2766.59,74.0,2,Bank Transfer,No,No,1,0
+CUST-10344,38,Month-to-Month,84.98,3172.84,28.6,2,Electronic Check,Yes,Yes,0,0
+CUST-10345,66,One Year,88.44,5749.42,58.3,2,Electronic Check,Yes,No,0,0
+CUST-10346,19,Month-to-Month,89.87,1707.56,67.2,1,Mailed Check,Yes,No,0,1
+CUST-10347,72,Month-to-Month,67.39,,38.3,2,Electronic Check,Yes,No,0,0
+CUST-10348,68,Two Year,74.18,5246.88,36.2,0,Credit Card,No,Yes,0,0
+CUST-10349,14,Two Year,56.28,741.59,39.2,2,Mailed Check,No,No,0,0
+CUST-10350,12,Month-to-Month,87.37,1037.02,67.8,1,Mailed Check,No,No,0,1
+CUST-10351,39,Month-to-Month,79.23,3211.57,,2,Credit Card,Yes,No,0,1
+CUST-10352,4,Month-to-Month,89.39,336.11,30.9,1,Bank Transfer,No,Yes,0,0
+CUST-10353,22,Two Year,33.13,731.8,55.6,1,Credit Card,Yes,No,0,0
+CUST-10354,32,Two Year,42.08,1307.69,43.7,0,Bank Transfer,Yes,No,0,0
+CUST-10355,70,Month-to-Month,94.16,6522.2,74.1,1,Electronic Check,No,No,0,0
+CUST-10356,72,One Year,60.08,4284.39,57.2,2,Electronic Check,Yes,No,0,0
+CUST-10357,11,Month-to-Month,90.21,979.42,96.2,1,Credit Card,No,Yes,0,1
+CUST-10358,65,Month-to-Month,88.42,6017.62,74.2,0,Electronic Check,No,No,0,0
+CUST-10359,7,Two Year,49.61,348.79,23.9,3,Bank Transfer,No,No,0,0
+CUST-10360,54,Month-to-Month,59.53,3370.37,51.2,2,Credit Card,Yes,No,0,0
+CUST-10361,61,Month-to-Month,87.8,5501.53,40.6,1,Mailed Check,Yes,Yes,1,0
+CUST-10362,65,Month-to-Month,70.54,4503.18,36.6,2,Bank Transfer,No,No,0,0
+CUST-10363,17,One Year,37.66,639.73,5.9,4,Credit Card,No,Yes,0,0
+CUST-10364,65,Two Year,45.44,2914.56,31.2,3,Bank Transfer,Yes,No,0,1
+CUST-10365,9,Two Year,59.8,559.42,52.8,1,Electronic Check,No,No,0,0
+CUST-10366,38,Month-to-Month,83.62,3058.44,48.9,2,Credit Card,Yes,Yes,1,0
+CUST-10367,34,Month-to-Month,81.18,2904.67,27.4,1,Electronic Check,Yes,No,0,0
+CUST-10368,23,Two Year,45.31,1052.19,6.4,2,Mailed Check,No,No,0,0
+CUST-10369,2,Month-to-Month,80.18,162.51,91.3,1,Bank Transfer,Yes,No,0,1
+CUST-10370,56,Two Year,37.67,2113.77,40.7,1,Mailed Check,Yes,Yes,0,0
+CUST-10371,25,One Year,77.94,1961.24,31.8,4,Mailed Check,No,No,0,0
+CUST-10372,48,Month-to-Month,85.56,4189.51,60.2,2,Mailed Check,No,Yes,0,1
+CUST-10373,30,Two Year,44.78,1368.39,80.5,2,Electronic Check,No,No,1,0
+CUST-10374,27,Month-to-Month,78.24,2040.02,60.8,3,Mailed Check,Yes,No,1,1
+CUST-10375,64,Month-to-Month,107.02,6917.04,5.0,2,Credit Card,No,Yes,0,0
+CUST-10376,7,One Year,66.05,454.28,97.2,2,Credit Card,Yes,No,1,0
+CUST-10377,54,Month-to-Month,77.43,4249.97,11.1,2,Credit Card,Yes,No,0,0
+CUST-10378,54,One Year,74.32,4036.32,42.9,0,Electronic Check,Yes,No,0,0
+CUST-10379,28,One Year,59.83,1610.85,19.3,1,Electronic Check,No,Yes,1,0
+CUST-10380,19,Two Year,75.25,1470.02,32.5,0,Electronic Check,No,Yes,0,0
+CUST-10381,1,Two Year,57.34,57.04,46.8,0,Electronic Check,No,No,0,0
+CUST-10382,68,Month-to-Month,91.31,6247.41,11.5,1,Credit Card,No,Yes,0,1
+CUST-10383,69,Month-to-Month,89.49,6302.73,50.5,2,Mailed Check,Yes,No,0,1
+CUST-10384,18,One Year,76.59,1403.91,70.8,2,Bank Transfer,Yes,Yes,0,0
+CUST-10385,3,Two Year,69.82,215.72,28.6,1,Credit Card,Yes,Yes,0,0
+CUST-10386,9,Month-to-Month,74.4,646.04,19.2,2,Credit Card,Yes,No,0,1
+CUST-10387,5,Month-to-Month,58.23,277.54,38.6,1,Credit Card,Yes,Yes,0,1
+CUST-10388,60,Month-to-Month,100.05,6124.87,49.3,1,Electronic Check,No,No,0,1
+CUST-10389,65,Month-to-Month,102.34,6441.35,44.9,2,Bank Transfer,No,Yes,0,0
+CUST-10390,12,One Year,47.64,545.24,13.9,4,Electronic Check,No,No,0,0
+CUST-10391,54,Month-to-Month,88.76,4580.94,62.4,2,Bank Transfer,Yes,Yes,0,1
+CUST-10392,13,Two Year,71.24,905.32,57.8,1,Bank Transfer,Yes,No,0,1
+CUST-10393,27,Two Year,68.6,1961.51,23.7,2,Credit Card,Yes,No,0,1
+CUST-10394,44,Two Year,47.11,1987.59,18.9,3,Mailed Check,Yes,Yes,0,0
+CUST-10395,52,Month-to-Month,52.1,2643.7,42.0,2,Electronic Check,Yes,No,1,0
+CUST-10396,63,Month-to-Month,112.18,7424.16,,2,Mailed Check,Yes,Yes,0,0
+CUST-10397,4,One Year,61.35,259.04,46.0,1,Bank Transfer,Yes,No,0,0
+CUST-10398,15,Two Year,45.05,653.76,66.1,2,Bank Transfer,No,Yes,0,0
+CUST-10399,21,Month-to-Month,57.47,1261.97,39.9,2,Bank Transfer,Yes,No,0,1
+CUST-10400,23,Two Year,43.04,947.03,11.8,1,Bank Transfer,Yes,Yes,0,0
+CUST-10401,72,Month-to-Month,70.99,5271.69,53.7,1,Mailed Check,Yes,No,0,0
+CUST-10402,56,Two Year,54.36,2866.26,36.5,2,Credit Card,Yes,No,0,0
+CUST-10403,24,Month-to-Month,89.38,2121.08,49.3,1,Bank Transfer,Yes,No,1,1
+CUST-10404,70,Month-to-Month,65.8,4466.35,53.5,0,Bank Transfer,Yes,Yes,0,0
+CUST-10405,36,One Year,51.48,1898.65,52.8,1,Credit Card,Yes,Yes,0,0
+CUST-10406,37,Month-to-Month,82.94,2890.57,50.7,1,Mailed Check,Yes,Yes,0,1
+CUST-10407,32,Month-to-Month,66.4,,43.0,3,Credit Card,No,No,1,1
+CUST-10408,11,Month-to-Month,78.63,885.35,89.8,1,Credit Card,Yes,No,1,1
+CUST-10409,68,Month-to-Month,51.82,3332.08,63.1,3,Electronic Check,Yes,Yes,0,0
+CUST-10410,2,One Year,81.2,170.14,66.1,0,Electronic Check,Yes,No,0,1
+CUST-10411,13,Month-to-Month,88.87,1136.07,54.7,2,Bank Transfer,Yes,Yes,0,1
+CUST-10412,17,One Year,60.15,981.48,21.9,1,Credit Card,Yes,Yes,0,0
+CUST-10413,21,Two Year,39.41,800.35,57.3,5,Credit Card,No,No,0,0
+CUST-10414,10,Month-to-Month,54.97,539.07,43.1,0,Electronic Check,Yes,Yes,0,0
+CUST-10415,2,Month-to-Month,76.28,147.04,36.2,1,Credit Card,No,Yes,1,1
+CUST-10416,49,Two Year,44.21,,31.6,2,Bank Transfer,Yes,No,0,0
+CUST-10417,70,Two Year,51.06,3631.21,19.5,0,Mailed Check,Yes,Yes,0,0
+CUST-10418,9,One Year,81.34,726.21,70.6,1,Electronic Check,Yes,No,0,1
+CUST-10419,22,Two Year,54.0,1177.6,53.6,1,Credit Card,Yes,No,0,0
+CUST-10420,37,Month-to-Month,103.04,3941.36,60.7,2,Credit Card,Yes,No,0,0
+CUST-10421,67,Month-to-Month,79.69,5211.74,48.0,1,Credit Card,No,No,0,0
+CUST-10422,50,One Year,51.87,2631.71,25.5,1,Credit Card,No,No,0,0
+CUST-10423,56,Month-to-Month,79.66,4671.3,6.3,0,Credit Card,No,Yes,0,1
+CUST-10424,42,One Year,53.26,2162.17,11.4,0,Credit Card,Yes,No,0,0
+CUST-10425,31,Month-to-Month,52.83,1661.29,24.6,5,Credit Card,No,No,0,1
+CUST-10426,15,One Year,47.37,,19.7,0,Credit Card,Yes,No,0,1
+CUST-10427,63,Month-to-Month,71.93,4547.79,52.0,2,Credit Card,Yes,Yes,0,0
+CUST-10428,58,Month-to-Month,77.73,4766.34,64.4,1,Bank Transfer,No,No,1,1
+CUST-10429,2,Month-to-Month,79.5,155.38,46.3,3,Bank Transfer,No,No,1,1
+CUST-10430,52,Month-to-Month,96.52,5057.76,83.0,0,Electronic Check,No,Yes,0,0
+CUST-10431,7,One Year,79.27,542.31,33.1,3,Bank Transfer,No,No,0,0
+CUST-10432,54,Month-to-Month,98.99,5027.12,52.9,0,Mailed Check,Yes,Yes,0,1
+CUST-10433,60,Month-to-Month,73.88,4697.34,45.8,0,Electronic Check,No,Yes,0,0
+CUST-10434,10,Month-to-Month,69.7,675.26,67.2,0,Credit Card,Yes,No,0,0
+CUST-10435,32,Month-to-Month,63.95,2162.58,45.5,0,Electronic Check,No,No,0,0
+CUST-10436,9,Two Year,65.54,600.69,46.6,0,Bank Transfer,No,Yes,0,0
+CUST-10437,41,Month-to-Month,80.96,3480.26,16.2,3,Electronic Check,Yes,Yes,0,1
+CUST-10438,67,Two Year,63.61,4500.81,25.3,2,Bank Transfer,Yes,Yes,0,0
+CUST-10439,6,Month-to-Month,84.25,509.61,72.4,0,Electronic Check,Yes,No,0,1
+CUST-10440,29,One Year,75.14,2309.72,5.8,0,Credit Card,Yes,No,0,0
+CUST-10441,71,Month-to-Month,68.57,5024.65,71.9,1,Mailed Check,Yes,No,0,0
+CUST-10442,22,Month-to-Month,71.6,1579.7,56.1,0,Credit Card,No,Yes,0,0
+CUST-10443,10,Two Year,57.05,581.11,26.0,3,Mailed Check,Yes,No,0,0
+CUST-10444,36,Two Year,56.25,1950.71,24.0,2,Mailed Check,No,No,0,0
+CUST-10445,37,Two Year,81.87,2851.45,87.6,2,Mailed Check,Yes,No,0,0
+CUST-10446,48,Month-to-Month,90.49,4216.75,80.9,4,Electronic Check,Yes,Yes,1,1
+CUST-10447,23,Month-to-Month,76.63,1748.74,,0,Bank Transfer,Yes,Yes,0,0
+CUST-10448,69,One Year,78.39,5232.4,51.1,1,Electronic Check,No,No,1,0
+CUST-10449,38,Month-to-Month,62.44,2376.72,29.9,4,Credit Card,Yes,No,0,1
+CUST-10450,21,One Year,59.44,1271.9,44.5,0,Mailed Check,Yes,Yes,0,0
+CUST-10451,70,One Year,77.27,5510.02,34.6,2,Bank Transfer,Yes,No,0,0
+CUST-10452,67,One Year,65.05,4564.29,42.2,2,Credit Card,No,Yes,0,0
+CUST-10453,36,Two Year,85.63,3255.18,87.2,2,Credit Card,Yes,Yes,0,0
+CUST-10454,2,One Year,38.79,81.22,32.7,1,Bank Transfer,Yes,No,1,0
+CUST-10455,43,Month-to-Month,75.33,3285.9,26.4,0,Bank Transfer,No,No,0,1
+CUST-10456,40,Month-to-Month,70.27,2711.56,18.3,2,Credit Card,No,Yes,0,0
+CUST-10457,11,One Year,77.85,901.92,50.8,1,Mailed Check,Yes,No,0,1
+CUST-10458,46,Month-to-Month,69.34,3065.19,30.1,1,Electronic Check,Yes,No,0,1
+CUST-10459,61,Month-to-Month,70.22,4104.25,50.5,0,Electronic Check,Yes,Yes,0,1
+CUST-10460,8,Month-to-Month,64.9,507.83,11.3,4,Bank Transfer,Yes,No,0,1
+CUST-10461,53,One Year,50.98,2725.81,52.6,0,Mailed Check,No,No,0,0
+CUST-10462,11,Two Year,58.88,661.78,20.4,0,Electronic Check,Yes,No,0,1
+CUST-10463,54,One Year,67.04,3408.72,45.4,2,Electronic Check,Yes,No,0,0
+CUST-10464,31,Month-to-Month,76.06,2436.52,40.9,3,Electronic Check,Yes,No,0,1
+CUST-10465,1,Month-to-Month,77.73,74.7,82.6,0,Mailed Check,Yes,Yes,0,1
+CUST-10466,70,One Year,60.83,4154.11,45.7,2,Electronic Check,Yes,Yes,0,0
+CUST-10467,12,Month-to-Month,66.3,778.61,83.1,0,Credit Card,No,No,0,1
+CUST-10468,43,One Year,70.69,2978.55,57.0,2,Mailed Check,Yes,No,0,0
+CUST-10469,14,One Year,63.86,921.97,71.9,1,Electronic Check,No,Yes,0,0
+CUST-10470,68,Month-to-Month,68.05,4372.49,40.6,0,Credit Card,No,Yes,0,0
+CUST-10471,54,Month-to-Month,103.92,5407.31,64.3,2,Credit Card,Yes,No,0,1
+CUST-10472,58,Month-to-Month,70.16,3836.02,69.9,0,Bank Transfer,Yes,Yes,0,0
+CUST-10473,32,Two Year,76.86,2541.66,66.0,1,Credit Card,Yes,Yes,0,1
+CUST-10474,34,One Year,38.54,1386.42,45.1,2,Credit Card,Yes,No,0,0
+CUST-10475,46,Month-to-Month,72.49,3398.38,39.8,0,Electronic Check,Yes,No,0,1
+CUST-10476,57,Two Year,59.64,3436.25,38.7,3,Bank Transfer,No,No,0,0
+CUST-10477,61,Month-to-Month,87.63,5607.18,74.4,3,Bank Transfer,Yes,No,0,0
+CUST-10478,2,Month-to-Month,89.17,173.1,79.1,1,Electronic Check,Yes,Yes,0,0
+CUST-10479,48,Two Year,78.0,3549.22,36.4,0,Credit Card,Yes,No,0,0
+CUST-10480,8,Month-to-Month,79.49,636.68,,1,Mailed Check,Yes,Yes,1,1
+CUST-10481,21,Month-to-Month,77.81,1587.02,30.2,0,Electronic Check,No,Yes,0,0
+CUST-10482,60,One Year,38.09,2271.98,50.9,2,Electronic Check,Yes,No,0,0
+CUST-10483,19,Month-to-Month,81.86,1547.18,31.1,2,Credit Card,No,No,0,1
+CUST-10484,58,One Year,52.74,2992.42,55.8,2,Electronic Check,No,No,0,0
+CUST-10485,34,Month-to-Month,97.79,3319.4,66.1,2,Electronic Check,Yes,Yes,0,1
+CUST-10486,17,Month-to-Month,81.47,1365.07,38.6,0,Credit Card,Yes,No,0,1
+CUST-10487,25,Month-to-Month,91.4,2178.9,84.3,3,Electronic Check,Yes,No,0,0
+CUST-10488,39,Month-to-Month,60.35,2457.23,12.9,0,Credit Card,No,No,0,0
+CUST-10489,56,Month-to-Month,71.31,4089.81,79.1,2,Bank Transfer,Yes,No,0,0
+CUST-10490,44,Month-to-Month,93.06,3869.26,59.9,1,Credit Card,No,Yes,1,0
+CUST-10491,68,Two Year,66.35,4303.78,5.0,0,Electronic Check,No,No,0,0
+CUST-10492,63,Month-to-Month,62.12,3724.07,74.6,1,Bank Transfer,No,No,0,1
+CUST-10493,55,Month-to-Month,67.3,3506.84,64.0,2,Electronic Check,Yes,No,0,1
+CUST-10494,44,Month-to-Month,115.26,4803.09,52.8,1,Bank Transfer,Yes,No,1,0
+CUST-10495,21,Month-to-Month,77.73,1565.17,28.9,2,Credit Card,No,No,0,1
+CUST-10496,30,Month-to-Month,108.82,3400.88,27.7,1,Bank Transfer,Yes,Yes,1,0
+CUST-10497,9,One Year,62.36,583.35,91.1,2,Electronic Check,No,Yes,1,1
+CUST-10498,27,Month-to-Month,80.43,2245.4,30.7,1,Electronic Check,Yes,No,0,1
+CUST-10499,67,Two Year,53.3,3620.26,14.4,1,Credit Card,Yes,No,0,0
+CUST-10500,31,Two Year,65.15,2073.82,49.2,0,Electronic Check,No,No,0,0
+CUST-10501,9,Month-to-Month,100.44,929.83,23.4,1,Electronic Check,Yes,Yes,0,0
+CUST-10502,47,Month-to-Month,57.37,2822.36,21.4,0,Bank Transfer,Yes,Yes,0,1
+CUST-10503,70,Month-to-Month,69.66,5012.15,65.3,1,Bank Transfer,Yes,No,1,0
+CUST-10504,63,One Year,44.04,2853.25,45.7,1,Electronic Check,Yes,No,0,0
+CUST-10505,20,Month-to-Month,73.67,1527.16,39.1,2,Mailed Check,No,Yes,0,0
+CUST-10506,33,Two Year,48.85,1622.95,38.5,2,Bank Transfer,Yes,No,0,0
+CUST-10507,39,One Year,69.5,2617.16,36.5,2,Mailed Check,Yes,Yes,0,0
+CUST-10508,18,Two Year,70.8,1210.86,44.5,1,Bank Transfer,Yes,No,1,1
+CUST-10509,20,One Year,28.63,567.04,15.8,1,Bank Transfer,No,Yes,0,0
+CUST-10510,18,Two Year,40.3,689.86,23.5,0,Credit Card,Yes,Yes,0,0
+CUST-10511,72,Month-to-Month,54.25,3751.0,27.8,2,Bank Transfer,No,Yes,1,0
+CUST-10512,54,Month-to-Month,59.88,3048.76,27.4,3,Mailed Check,No,No,1,1
+CUST-10513,61,Month-to-Month,78.23,4657.62,69.3,3,Electronic Check,Yes,No,0,0
+CUST-10514,59,Two Year,59.64,3717.22,57.3,2,Electronic Check,No,No,0,0
+CUST-10515,70,One Year,66.45,4583.92,25.6,2,Electronic Check,No,No,0,0
+CUST-10516,8,Two Year,69.38,537.78,21.4,1,Mailed Check,Yes,Yes,0,0
+CUST-10517,64,Month-to-Month,56.83,3594.98,37.7,1,Credit Card,Yes,Yes,0,0
+CUST-10518,5,Two Year,64.75,316.03,86.8,0,Bank Transfer,No,No,0,0
+CUST-10519,35,Month-to-Month,40.58,1449.93,14.6,1,Bank Transfer,No,Yes,1,0
+CUST-10520,43,Month-to-Month,57.79,2525.07,38.0,2,Mailed Check,No,No,0,1
+CUST-10521,26,Two Year,53.74,1317.99,41.6,3,Electronic Check,No,No,1,1
+CUST-10522,11,Month-to-Month,83.54,920.19,48.1,2,Bank Transfer,Yes,No,1,0
+CUST-10523,14,Month-to-Month,43.55,575.77,27.1,1,Mailed Check,No,Yes,0,1
+CUST-10524,60,One Year,88.44,5419.34,75.1,2,Electronic Check,No,No,0,0
+CUST-10525,23,Month-to-Month,105.51,2553.64,67.0,1,Bank Transfer,Yes,Yes,0,0
+CUST-10526,23,Month-to-Month,106.12,2560.11,75.1,1,Credit Card,Yes,Yes,0,0
+CUST-10527,67,Month-to-Month,43.49,2810.93,48.0,2,Bank Transfer,Yes,No,0,0
+CUST-10528,11,Month-to-Month,81.37,921.13,67.4,1,Credit Card,No,No,0,1
+CUST-10529,66,Two Year,33.26,2272.36,64.3,0,Electronic Check,Yes,No,0,0
+CUST-10530,67,One Year,66.1,4622.34,70.8,1,Electronic Check,No,Yes,0,0
+CUST-10531,44,Month-to-Month,73.96,3160.36,93.4,1,Electronic Check,Yes,No,0,0
+CUST-10532,12,Month-to-Month,98.11,1170.37,79.7,4,Electronic Check,Yes,No,0,1
+CUST-10533,12,Month-to-Month,86.79,1006.67,38.0,0,Bank Transfer,Yes,No,0,1
+CUST-10534,21,One Year,62.88,1245.1,60.0,1,Credit Card,Yes,No,0,0
+CUST-10535,42,Two Year,78.84,3374.46,62.8,1,Electronic Check,No,Yes,1,0
+CUST-10536,12,Two Year,120.27,1431.37,101.5,5,Bank Transfer,Yes,No,1,1
+CUST-10537,33,Month-to-Month,62.45,1998.56,23.5,3,Bank Transfer,No,No,0,1
+CUST-10538,9,Month-to-Month,61.17,573.46,53.6,2,Credit Card,Yes,No,0,1
+CUST-10539,39,Month-to-Month,77.41,3017.43,34.5,1,Mailed Check,No,No,0,1
+CUST-10540,2,One Year,55.95,118.54,50.8,0,Credit Card,Yes,No,0,0
+CUST-10541,52,Month-to-Month,73.45,3953.85,42.4,2,Bank Transfer,Yes,No,0,0
+CUST-10542,4,One Year,65.26,272.61,53.4,1,Electronic Check,Yes,No,0,0
+CUST-10543,15,One Year,81.0,1254.85,21.1,0,Bank Transfer,Yes,Yes,1,0
+CUST-10544,13,Month-to-Month,85.72,1061.66,66.9,2,Mailed Check,Yes,Yes,0,1
+CUST-10545,60,Month-to-Month,78.69,4474.96,52.7,0,Bank Transfer,No,No,0,0
+CUST-10546,4,Month-to-Month,70.88,297.64,48.9,3,Credit Card,Yes,No,1,1
+CUST-10547,31,Month-to-Month,83.23,2468.11,89.1,2,Credit Card,Yes,No,0,1
+CUST-10548,43,Month-to-Month,90.87,3856.41,45.2,1,Credit Card,Yes,No,0,1
+CUST-10549,38,One Year,60.62,2333.94,49.1,0,Bank Transfer,Yes,No,1,0
+CUST-10550,50,Month-to-Month,74.93,3616.98,49.2,1,Bank Transfer,No,Yes,0,0
+CUST-10551,58,Month-to-Month,96.91,5435.49,58.9,0,Mailed Check,Yes,Yes,0,0
+CUST-10552,29,One Year,33.52,968.14,77.2,1,Credit Card,No,No,0,0
+CUST-10553,60,One Year,66.59,3928.71,45.6,2,Electronic Check,No,No,1,0
+CUST-10554,23,Month-to-Month,51.9,1218.99,27.8,3,Credit Card,Yes,No,0,0
+CUST-10555,71,Two Year,66.67,4492.2,81.8,1,Electronic Check,Yes,No,0,0
+CUST-10556,37,Two Year,67.91,2509.28,38.6,1,Electronic Check,Yes,No,0,0
+CUST-10557,53,One Year,100.86,5136.63,24.2,1,Electronic Check,Yes,No,0,0
+CUST-10558,64,One Year,46.75,3030.32,22.5,6,Bank Transfer,Yes,No,0,0
+CUST-10559,58,Month-to-Month,66.98,3705.93,19.5,1,Electronic Check,No,Yes,0,0
+CUST-10560,62,Two Year,43.29,2586.59,5.0,1,Electronic Check,No,No,0,0
+CUST-10561,39,Month-to-Month,77.72,3141.61,40.9,2,Electronic Check,Yes,No,0,1
+CUST-10562,4,Two Year,59.58,230.75,40.4,0,Mailed Check,No,Yes,0,0
+CUST-10563,36,One Year,77.19,2857.89,71.6,2,Bank Transfer,Yes,No,0,0
+CUST-10564,14,Month-to-Month,20.0,272.37,40.6,3,Electronic Check,No,No,0,1
+CUST-10565,65,Month-to-Month,77.03,4847.75,59.6,1,Electronic Check,Yes,No,0,0
+CUST-10566,18,One Year,70.66,1241.23,,3,Credit Card,Yes,No,0,1
+CUST-10567,17,One Year,47.84,850.46,55.4,1,Electronic Check,No,Yes,1,0
+CUST-10568,18,Month-to-Month,99.56,1769.97,83.7,0,Credit Card,No,Yes,1,1
+CUST-10569,47,One Year,51.17,2331.04,46.8,0,Credit Card,No,Yes,0,0
+CUST-10570,42,Two Year,76.65,3233.45,56.3,0,Mailed Check,Yes,Yes,0,0
+CUST-10571,69,Month-to-Month,56.17,3822.54,15.4,1,Electronic Check,No,No,0,1
+CUST-10572,30,Month-to-Month,89.81,2788.13,73.5,2,Bank Transfer,Yes,No,0,1
+CUST-10573,21,Month-to-Month,65.7,1460.9,79.6,0,Electronic Check,Yes,No,0,0
+CUST-10574,4,Two Year,54.62,219.18,46.6,0,Mailed Check,Yes,Yes,1,0
+CUST-10575,1,Month-to-Month,72.66,72.24,34.5,0,Mailed Check,Yes,Yes,0,1
+CUST-10576,27,Two Year,30.0,794.74,28.3,4,Bank Transfer,Yes,Yes,0,1
+CUST-10577,67,Month-to-Month,79.26,5612.06,40.3,2,Credit Card,Yes,No,1,1
+CUST-10578,38,One Year,62.67,2376.68,35.7,0,Electronic Check,No,Yes,0,1
+CUST-10579,65,Month-to-Month,62.52,3906.77,55.8,2,Bank Transfer,No,No,0,0
+CUST-10580,8,Month-to-Month,94.86,801.61,59.8,1,Bank Transfer,No,No,0,1
+CUST-10581,7,One Year,34.49,254.78,53.2,3,Electronic Check,Yes,No,0,1
+CUST-10582,61,Month-to-Month,80.06,4845.99,56.4,0,Credit Card,No,Yes,1,0
+CUST-10583,8,One Year,47.91,376.3,20.5,2,Credit Card,Yes,Yes,0,1
+CUST-10584,4,Two Year,30.39,124.19,21.6,2,Bank Transfer,Yes,No,0,0
+CUST-10585,30,Two Year,68.74,2143.6,33.8,0,Bank Transfer,No,No,0,0
+CUST-10586,67,Two Year,60.2,4032.69,38.3,2,Bank Transfer,Yes,Yes,1,0
+CUST-10587,50,Month-to-Month,91.85,4499.26,89.0,1,Bank Transfer,Yes,No,0,1
+CUST-10588,8,One Year,77.31,603.74,87.2,0,Electronic Check,Yes,No,0,0
+CUST-10589,61,Two Year,45.63,2725.51,53.7,2,Credit Card,Yes,No,0,0
+CUST-10590,61,Month-to-Month,42.97,2501.03,38.4,1,Electronic Check,No,Yes,1,1
+CUST-10591,58,Month-to-Month,84.99,,23.5,1,Bank Transfer,Yes,Yes,0,0
+CUST-10592,65,Two Year,65.29,4042.67,48.3,0,Credit Card,Yes,Yes,0,0
+CUST-10593,18,Month-to-Month,73.64,1309.35,31.0,1,Credit Card,Yes,Yes,1,1
+CUST-10594,71,One Year,105.89,7820.37,90.7,2,Electronic Check,Yes,No,0,0
+CUST-10595,24,Two Year,36.7,,5.0,0,Electronic Check,No,No,0,0
+CUST-10596,58,One Year,71.2,4027.89,53.6,2,Credit Card,No,No,0,0
+CUST-10597,42,Month-to-Month,74.2,3284.03,29.5,1,Electronic Check,No,No,0,0
+CUST-10598,57,Month-to-Month,102.46,5578.49,56.7,0,Electronic Check,No,Yes,0,0
+CUST-10599,46,Month-to-Month,76.54,3683.44,61.1,0,Bank Transfer,Yes,Yes,0,0
+CUST-10600,47,Month-to-Month,53.76,2393.94,60.3,4,Credit Card,No,No,0,0
+CUST-10601,45,Two Year,46.63,2076.58,36.1,4,Credit Card,Yes,No,0,0
+CUST-10602,57,Two Year,61.95,3586.97,57.9,1,Credit Card,Yes,No,0,0
+CUST-10603,54,Month-to-Month,55.67,2959.3,,2,Bank Transfer,No,Yes,1,0
+CUST-10604,10,Month-to-Month,47.88,480.79,42.7,0,Electronic Check,Yes,Yes,0,1
+CUST-10605,60,Two Year,60.7,3512.64,62.3,0,Bank Transfer,No,Yes,0,0
+CUST-10606,39,Month-to-Month,88.32,3473.01,58.6,1,Mailed Check,No,No,0,1
+CUST-10607,24,One Year,49.53,1136.59,27.7,2,Bank Transfer,No,No,0,0
+CUST-10608,38,Month-to-Month,81.29,3198.78,43.9,1,Credit Card,Yes,No,0,1
+CUST-10609,70,One Year,63.15,4464.95,63.4,2,Bank Transfer,Yes,No,0,0
+CUST-10610,62,Month-to-Month,86.84,5372.41,29.6,0,Credit Card,No,Yes,0,0
+CUST-10611,61,One Year,77.24,4459.85,29.1,1,Credit Card,Yes,No,0,0
+CUST-10612,34,Month-to-Month,29.1,989.37,43.2,0,Credit Card,Yes,Yes,0,1
+CUST-10613,57,One Year,56.46,,32.0,1,Electronic Check,No,No,1,0
+CUST-10614,28,Month-to-Month,85.32,2321.78,21.8,4,Electronic Check,No,No,1,1
+CUST-10615,50,Month-to-Month,68.61,3503.61,72.0,2,Credit Card,No,No,0,0
+CUST-10616,47,One Year,58.5,2609.86,19.5,1,Electronic Check,Yes,Yes,0,0
+CUST-10617,18,Month-to-Month,89.51,1554.86,48.3,1,Credit Card,Yes,No,0,1
+CUST-10618,20,Month-to-Month,77.46,1593.36,35.7,1,Credit Card,Yes,No,0,1
+CUST-10619,5,Month-to-Month,103.14,493.87,51.1,0,Mailed Check,Yes,Yes,1,1
+CUST-10620,11,Month-to-Month,96.29,1026.85,37.0,0,Electronic Check,Yes,Yes,1,1
+CUST-10621,32,Month-to-Month,73.87,2406.63,61.1,2,Credit Card,Yes,No,0,0
+CUST-10622,35,Two Year,57.26,2059.13,43.3,2,Credit Card,Yes,Yes,1,0
+CUST-10623,12,Month-to-Month,24.69,280.33,49.3,1,Electronic Check,Yes,Yes,0,0
+CUST-10624,31,Two Year,60.2,1782.58,29.9,2,Electronic Check,Yes,Yes,1,0
+CUST-10625,44,Two Year,45.29,1979.88,79.5,0,Electronic Check,Yes,Yes,0,0
+CUST-10626,17,Month-to-Month,79.98,1374.8,10.9,0,Electronic Check,Yes,No,0,1
+CUST-10627,25,One Year,56.0,1392.24,8.9,1,Electronic Check,No,No,0,0
+CUST-10628,27,Two Year,57.33,1575.23,76.1,1,Credit Card,Yes,Yes,1,0
+CUST-10629,37,One Year,81.12,3093.64,58.9,1,Credit Card,No,No,0,0
+CUST-10630,27,Month-to-Month,75.53,2149.32,54.3,1,Electronic Check,Yes,Yes,0,0
+CUST-10631,54,Month-to-Month,117.05,6206.84,70.6,1,Electronic Check,Yes,Yes,0,0
+CUST-10632,24,Month-to-Month,80.18,1846.52,60.5,1,Electronic Check,Yes,Yes,0,0
+CUST-10633,32,One Year,78.18,2430.94,54.4,5,Credit Card,Yes,No,1,1
+CUST-10634,28,Two Year,62.3,1670.75,23.5,2,Electronic Check,Yes,No,0,1
+CUST-10635,14,Two Year,86.2,1191.49,67.5,0,Credit Card,No,No,0,0
+CUST-10636,50,Month-to-Month,86.66,4526.72,64.5,2,Electronic Check,No,Yes,0,0
+CUST-10637,17,One Year,57.83,965.07,,2,Electronic Check,Yes,Yes,0,0
+CUST-10638,22,Month-to-Month,70.64,1488.59,81.0,1,Mailed Check,Yes,Yes,0,0
+CUST-10639,58,Two Year,74.88,4354.84,53.8,2,Electronic Check,No,No,0,0
+CUST-10640,69,Month-to-Month,67.93,4963.87,20.2,2,Electronic Check,Yes,Yes,0,0
+CUST-10641,49,Two Year,47.02,2217.77,72.9,3,Electronic Check,Yes,No,0,0
+CUST-10642,66,Two Year,46.04,3139.96,16.8,1,Mailed Check,No,No,0,0
+CUST-10643,62,Month-to-Month,97.0,6247.36,61.7,1,Credit Card,Yes,No,0,1
+CUST-10644,35,Month-to-Month,70.04,2422.38,40.4,4,Credit Card,No,No,0,1
+CUST-10645,56,Two Year,61.31,3482.62,33.8,0,Mailed Check,Yes,Yes,1,0
+CUST-10646,24,Month-to-Month,51.45,1224.78,54.3,2,Electronic Check,Yes,No,1,1
+CUST-10647,34,One Year,45.69,1509.15,41.9,1,Mailed Check,Yes,Yes,0,0
+CUST-10648,39,Two Year,82.31,3181.63,60.1,3,Electronic Check,No,No,0,0
+CUST-10649,70,One Year,55.14,3672.35,24.0,0,Credit Card,Yes,No,1,1
+CUST-10650,62,Month-to-Month,97.64,6204.02,51.7,2,Credit Card,No,Yes,0,0
+CUST-10651,36,Month-to-Month,65.16,2438.42,28.4,0,Credit Card,No,No,0,0
+CUST-10652,47,Month-to-Month,67.42,3095.5,40.6,1,Mailed Check,No,Yes,0,0
+CUST-10653,15,Two Year,45.54,688.55,34.6,0,Electronic Check,Yes,Yes,0,0
+CUST-10654,58,Month-to-Month,86.31,4845.08,88.1,0,Mailed Check,Yes,No,0,1
+CUST-10655,40,Month-to-Month,67.4,2575.48,39.4,0,Credit Card,Yes,No,0,1
+CUST-10656,39,Month-to-Month,66.4,2640.44,5.0,1,Bank Transfer,Yes,No,0,0
+CUST-10657,56,Two Year,56.72,3036.86,68.8,2,Mailed Check,No,No,1,0
+CUST-10658,46,Month-to-Month,65.71,3124.94,53.0,0,Electronic Check,Yes,No,0,0
+CUST-10659,6,Two Year,92.89,542.07,50.9,1,Mailed Check,No,Yes,0,0
+CUST-10660,21,One Year,69.8,1521.83,36.7,0,Credit Card,Yes,Yes,0,0
+CUST-10661,13,Two Year,65.49,837.94,25.0,3,Bank Transfer,Yes,No,0,0
+CUST-10662,53,Two Year,49.89,2602.55,77.2,0,Electronic Check,Yes,Yes,0,0
+CUST-10663,3,Two Year,48.21,148.98,38.9,1,Credit Card,No,No,0,1
+CUST-10664,15,Two Year,86.69,1301.95,16.6,0,Bank Transfer,Yes,Yes,0,1
+CUST-10665,44,Month-to-Month,101.26,4295.57,63.0,0,Credit Card,Yes,Yes,0,0
+CUST-10666,51,Two Year,62.18,3304.53,66.9,0,Electronic Check,No,No,1,0
+CUST-10667,37,One Year,95.58,3468.62,57.6,1,Electronic Check,Yes,No,0,1
+CUST-10668,62,One Year,64.12,3785.94,25.4,3,Mailed Check,Yes,No,1,1
+CUST-10669,67,Two Year,48.43,3212.1,18.1,1,Electronic Check,Yes,No,0,0
+CUST-10670,10,Two Year,43.21,435.94,17.8,1,Bank Transfer,Yes,Yes,0,0
+CUST-10671,69,One Year,58.76,4107.9,72.0,2,Mailed Check,Yes,No,0,0
+CUST-10672,45,Month-to-Month,88.64,4149.44,50.6,1,Electronic Check,Yes,Yes,0,0
+CUST-10673,46,Month-to-Month,99.6,4604.37,22.3,2,Electronic Check,Yes,No,0,1
+CUST-10674,7,Month-to-Month,64.08,433.69,51.1,1,Bank Transfer,Yes,Yes,0,1
+CUST-10675,45,Month-to-Month,81.73,3572.66,52.4,2,Electronic Check,Yes,No,0,1
+CUST-10676,53,Month-to-Month,54.65,2757.71,31.1,2,Credit Card,Yes,Yes,0,0
+CUST-10677,42,Month-to-Month,87.99,3800.21,31.4,2,Bank Transfer,Yes,No,1,1
+CUST-10678,7,Month-to-Month,75.59,504.11,26.2,0,Credit Card,Yes,No,0,1
+CUST-10679,38,One Year,77.01,2963.54,69.7,0,Credit Card,Yes,No,0,0
+CUST-10680,68,Month-to-Month,73.37,5047.2,51.6,2,Bank Transfer,Yes,Yes,1,1
+CUST-10681,53,Two Year,77.62,4254.8,57.7,1,Credit Card,Yes,No,1,0
+CUST-10682,10,One Year,50.97,483.68,43.7,2,Electronic Check,No,Yes,0,0
+CUST-10683,70,Month-to-Month,90.23,6090.93,59.1,2,Credit Card,No,Yes,0,0
+CUST-10684,70,Month-to-Month,102.81,7550.4,47.6,1,Mailed Check,Yes,Yes,0,0
+CUST-10685,13,Month-to-Month,65.98,865.18,,2,Bank Transfer,Yes,Yes,0,1
+CUST-10686,58,Two Year,61.73,3562.16,65.9,1,Credit Card,Yes,No,0,0
+CUST-10687,30,Month-to-Month,83.78,2588.1,78.6,1,Electronic Check,No,Yes,0,1
+CUST-10688,43,Month-to-Month,76.15,3432.62,23.2,1,Electronic Check,Yes,Yes,0,1
+CUST-10689,33,Two Year,60.16,1928.82,37.9,2,Electronic Check,Yes,No,0,1
+CUST-10690,57,Two Year,63.26,3779.54,59.9,1,Electronic Check,Yes,No,1,0
+CUST-10691,72,Month-to-Month,61.94,4250.27,80.3,1,Mailed Check,Yes,No,1,0
+CUST-10692,58,Month-to-Month,37.5,,69.8,2,Electronic Check,Yes,No,0,0
+CUST-10693,68,Month-to-Month,101.34,6613.97,40.6,0,Bank Transfer,No,Yes,0,0
+CUST-10694,69,Month-to-Month,82.62,5540.86,75.4,1,Electronic Check,No,No,0,0
+CUST-10695,7,Month-to-Month,75.46,502.65,48.6,0,Electronic Check,Yes,Yes,0,1
+CUST-10696,19,One Year,74.75,1472.01,68.1,1,Credit Card,Yes,Yes,0,0
+CUST-10697,52,Two Year,57.89,3185.2,57.0,1,Electronic Check,Yes,Yes,0,0
+CUST-10698,43,One Year,58.29,2445.41,16.1,2,Bank Transfer,Yes,No,0,1
+CUST-10699,4,One Year,93.58,366.49,64.8,2,Mailed Check,Yes,Yes,0,0
+CUST-10700,7,Month-to-Month,63.42,432.17,63.3,3,Mailed Check,Yes,No,0,1
+CUST-10701,38,Two Year,71.48,2603.73,45.6,0,Electronic Check,No,Yes,0,0
+CUST-10702,45,One Year,70.09,3262.84,40.6,0,Bank Transfer,No,No,0,0
+CUST-10703,13,Two Year,64.62,795.78,,2,Electronic Check,No,No,0,0
+CUST-10704,13,Two Year,40.05,,48.7,2,Mailed Check,No,Yes,0,0
+CUST-10705,10,Month-to-Month,69.77,733.48,49.6,0,Credit Card,Yes,No,1,1
+CUST-10706,41,Month-to-Month,63.58,2487.42,24.8,1,Electronic Check,Yes,No,0,1
+CUST-10707,1,Month-to-Month,101.53,101.89,50.0,1,Electronic Check,Yes,No,0,1
+CUST-10708,42,Month-to-Month,76.82,3417.26,51.0,0,Electronic Check,Yes,Yes,0,0
+CUST-10709,35,Two Year,49.82,1817.48,27.3,2,Electronic Check,Yes,No,0,0
+CUST-10710,34,Month-to-Month,63.67,2220.67,43.3,0,Mailed Check,No,Yes,0,1
+CUST-10711,49,One Year,70.86,3273.17,10.8,0,Bank Transfer,Yes,Yes,0,1
+CUST-10712,38,One Year,59.7,2151.1,68.9,0,Mailed Check,Yes,Yes,0,0
+CUST-10713,53,Month-to-Month,83.83,4599.75,50.7,1,Electronic Check,Yes,No,0,1
+CUST-10714,56,Month-to-Month,78.37,4323.65,26.4,0,Credit Card,No,Yes,1,0
+CUST-10715,67,One Year,54.27,3709.58,5.0,2,Electronic Check,Yes,No,1,0
+CUST-10716,58,One Year,74.13,4422.94,67.5,1,Credit Card,Yes,Yes,0,0
+CUST-10717,38,Month-to-Month,68.03,2561.0,56.0,4,Electronic Check,Yes,No,0,1
+CUST-10718,36,Month-to-Month,93.27,3214.03,57.9,0,Electronic Check,No,Yes,0,0
+CUST-10719,17,One Year,55.48,930.34,57.7,1,Credit Card,No,No,0,0
+CUST-10720,44,Month-to-Month,49.06,2254.76,55.4,2,Electronic Check,Yes,No,0,0
+CUST-10721,11,Two Year,45.31,488.31,,2,Credit Card,No,Yes,0,0
+CUST-10722,68,Month-to-Month,44.92,2894.25,31.6,2,Bank Transfer,Yes,Yes,0,0
+CUST-10723,61,Month-to-Month,87.12,5607.12,43.1,2,Electronic Check,No,No,0,1
+CUST-10724,9,Month-to-Month,55.27,508.21,48.8,2,Mailed Check,Yes,No,0,1
+CUST-10725,57,Month-to-Month,81.4,4662.55,77.4,0,Credit Card,Yes,No,0,0
+CUST-10726,9,Month-to-Month,78.46,734.03,46.4,2,Bank Transfer,No,Yes,0,0
+CUST-10727,52,Month-to-Month,74.84,3850.19,76.7,1,Bank Transfer,Yes,No,0,0
+CUST-10728,7,Two Year,33.31,246.74,40.1,1,Bank Transfer,Yes,Yes,0,0
+CUST-10729,36,Month-to-Month,78.85,2960.4,56.2,0,Bank Transfer,No,Yes,0,1
+CUST-10730,48,Month-to-Month,27.22,1272.15,,2,Mailed Check,No,No,1,0
+CUST-10731,53,Month-to-Month,70.17,3661.46,78.6,0,Credit Card,Yes,No,0,0
+CUST-10732,31,Month-to-Month,83.65,2523.37,83.8,1,Electronic Check,No,No,1,1
+CUST-10733,67,One Year,84.54,,34.6,2,Electronic Check,No,No,0,1
+CUST-10734,56,Month-to-Month,106.36,6055.75,102.1,0,Credit Card,Yes,Yes,0,0
+CUST-10735,15,One Year,59.05,888.14,40.0,0,Electronic Check,No,No,0,0
+CUST-10736,49,Month-to-Month,69.7,3606.22,40.8,0,Electronic Check,Yes,Yes,0,0
+CUST-10737,53,Two Year,49.22,2599.98,5.0,2,Electronic Check,No,Yes,0,0
+CUST-10738,25,Month-to-Month,103.36,2671.98,63.7,1,Credit Card,Yes,Yes,0,1
+CUST-10739,54,Two Year,53.29,2932.25,18.0,0,Electronic Check,Yes,No,0,0
+CUST-10740,65,Month-to-Month,82.31,5361.83,58.0,1,Credit Card,Yes,No,0,0
+CUST-10741,59,Month-to-Month,78.99,4404.33,25.4,1,Bank Transfer,Yes,Yes,1,1
+CUST-10742,55,Two Year,69.65,3903.15,81.3,2,Bank Transfer,No,No,1,0
+CUST-10743,46,One Year,57.86,,52.3,2,Electronic Check,No,No,0,0
+CUST-10744,20,Two Year,57.59,1099.95,86.8,1,Credit Card,Yes,No,0,0
+CUST-10745,58,Month-to-Month,84.22,5058.22,30.0,4,Credit Card,Yes,No,1,1
+CUST-10746,27,One Year,60.14,1617.35,73.0,3,Credit Card,Yes,Yes,0,0
+CUST-10747,39,Two Year,57.71,2203.19,5.1,0,Bank Transfer,Yes,No,0,0
+CUST-10748,23,One Year,84.14,2010.45,54.6,3,Electronic Check,Yes,No,0,1
+CUST-10749,23,Month-to-Month,72.57,1637.74,33.8,0,Mailed Check,No,No,0,1
+CUST-10750,12,One Year,54.44,662.83,31.1,6,Electronic Check,No,No,0,1
+CUST-10751,70,One Year,58.27,4136.62,31.1,1,Bank Transfer,Yes,No,0,0
+CUST-10752,11,Two Year,58.14,605.22,23.1,0,Credit Card,Yes,Yes,0,0
+CUST-10753,7,Month-to-Month,62.51,433.52,17.7,2,Electronic Check,Yes,No,0,0
+CUST-10754,68,Month-to-Month,71.26,4684.48,37.1,1,Bank Transfer,Yes,Yes,0,0
+CUST-10755,40,Two Year,67.98,2621.17,47.1,1,Electronic Check,Yes,Yes,0,0
+CUST-10756,32,Month-to-Month,84.76,2762.76,73.9,2,Bank Transfer,Yes,No,0,0
+CUST-10757,54,One Year,61.42,3122.22,48.4,1,Credit Card,Yes,No,1,0
+CUST-10758,28,Month-to-Month,109.9,3250.41,82.8,1,Electronic Check,Yes,No,1,1
+CUST-10759,10,Month-to-Month,83.6,825.51,20.7,0,Electronic Check,No,No,0,1
+CUST-10760,53,One Year,82.03,4242.62,41.1,1,Bank Transfer,Yes,No,0,0
+CUST-10761,13,Month-to-Month,107.66,1470.11,72.9,1,Electronic Check,Yes,No,0,1
+CUST-10762,40,Month-to-Month,67.92,2712.45,51.6,2,Mailed Check,Yes,No,0,1
+CUST-10763,69,One Year,84.04,5878.31,33.2,1,Bank Transfer,No,Yes,0,0
+CUST-10764,68,One Year,65.21,4538.49,62.5,1,Bank Transfer,Yes,No,0,0
+CUST-10765,26,Two Year,40.61,1102.92,24.6,1,Electronic Check,Yes,Yes,0,0
+CUST-10766,57,Month-to-Month,49.2,2679.8,22.7,2,Bank Transfer,Yes,Yes,0,1
+CUST-10767,45,Month-to-Month,89.46,3823.6,62.0,2,Mailed Check,Yes,Yes,1,0
+CUST-10768,35,Two Year,55.16,2044.98,40.4,3,Electronic Check,Yes,No,0,0
+CUST-10769,11,Month-to-Month,71.01,735.08,35.4,1,Electronic Check,No,No,0,1
+CUST-10770,28,Month-to-Month,74.19,2129.22,35.8,2,Electronic Check,Yes,No,0,1
+CUST-10771,47,Month-to-Month,89.71,4272.57,31.0,0,Credit Card,Yes,No,0,1
+CUST-10772,72,One Year,45.03,3262.61,28.8,4,Bank Transfer,Yes,No,0,0
+CUST-10773,1,Two Year,76.79,79.42,69.9,2,Credit Card,No,Yes,0,0
+CUST-10774,52,One Year,58.27,3209.11,46.3,2,Credit Card,No,No,0,0
+CUST-10775,61,One Year,51.92,2994.91,58.3,0,Electronic Check,No,No,0,1
+CUST-10776,69,Month-to-Month,88.33,6178.53,62.2,2,Electronic Check,Yes,No,0,0
+CUST-10777,31,Month-to-Month,45.87,1458.96,24.8,0,Electronic Check,No,Yes,0,0
+CUST-10778,9,Month-to-Month,73.88,649.44,13.9,3,Mailed Check,No,Yes,0,0
+CUST-10779,20,Month-to-Month,55.06,,21.7,4,Credit Card,Yes,No,0,1
+CUST-10780,62,Month-to-Month,101.76,6276.56,43.2,1,Credit Card,Yes,Yes,0,0
+CUST-10781,64,Month-to-Month,55.17,3388.72,25.3,0,Bank Transfer,No,Yes,0,0
+CUST-10782,46,Month-to-Month,46.3,2220.38,56.8,1,Electronic Check,Yes,No,0,0
+CUST-10783,9,One Year,52.67,499.23,58.8,1,Electronic Check,No,Yes,0,0
+CUST-10784,9,One Year,70.56,604.52,89.9,0,Electronic Check,Yes,Yes,0,0
+CUST-10785,35,Month-to-Month,48.92,1763.91,22.8,1,Mailed Check,Yes,No,0,0
+CUST-10786,43,Month-to-Month,85.46,3549.11,82.9,3,Bank Transfer,Yes,No,1,1
+CUST-10787,3,Two Year,60.34,170.3,73.9,0,Credit Card,No,No,0,0
+CUST-10788,50,One Year,56.32,2735.11,36.1,1,Electronic Check,No,Yes,1,0
+CUST-10789,40,Two Year,45.71,1906.27,46.5,2,Electronic Check,Yes,Yes,0,0
+CUST-10790,1,Month-to-Month,90.44,86.55,77.5,2,Bank Transfer,Yes,No,0,1
+CUST-10791,7,Two Year,72.2,483.0,45.1,0,Credit Card,Yes,No,1,0
+CUST-10792,33,Month-to-Month,95.85,3253.78,51.8,1,Mailed Check,Yes,Yes,0,0
+CUST-10793,53,Month-to-Month,73.24,3838.1,34.1,4,Bank Transfer,No,No,0,1
+CUST-10794,60,Month-to-Month,32.31,1856.83,5.0,2,Credit Card,Yes,No,1,0
+CUST-10795,32,Month-to-Month,83.04,2571.18,51.5,2,Bank Transfer,Yes,No,0,1
+CUST-10796,22,Month-to-Month,102.47,2334.04,42.7,1,Mailed Check,Yes,Yes,0,1
+CUST-10797,70,Month-to-Month,98.21,6976.39,33.9,0,Credit Card,No,Yes,0,0
+CUST-10798,34,One Year,34.74,1218.14,41.6,1,Bank Transfer,Yes,Yes,0,0
+CUST-10799,23,Month-to-Month,54.59,1194.97,11.1,0,Mailed Check,No,Yes,0,1
+CUST-10800,32,Month-to-Month,66.54,2118.58,60.4,3,Electronic Check,Yes,No,0,1
+CUST-10801,1,Month-to-Month,110.81,114.76,69.5,0,Mailed Check,Yes,No,1,0
+CUST-10802,22,Month-to-Month,50.5,1079.78,30.7,1,Electronic Check,No,No,0,1
+CUST-10803,38,Month-to-Month,55.34,,39.1,1,Bank Transfer,Yes,No,0,0
+CUST-10804,67,Month-to-Month,92.97,6140.63,29.7,2,Bank Transfer,No,Yes,0,0
+CUST-10805,54,Month-to-Month,68.24,3611.28,59.9,1,Credit Card,Yes,Yes,0,0
+CUST-10806,57,One Year,89.97,4934.73,56.2,1,Credit Card,No,Yes,1,0
+CUST-10807,40,Two Year,32.6,1375.03,37.6,1,Credit Card,No,Yes,0,0
+CUST-10808,8,Month-to-Month,84.3,673.03,60.5,0,Electronic Check,No,No,0,1
+CUST-10809,29,One Year,50.33,1478.5,25.8,1,Electronic Check,Yes,No,1,1
+CUST-10810,72,Two Year,71.39,4906.38,15.6,3,Electronic Check,No,No,1,0
+CUST-10811,4,Two Year,67.09,271.9,63.6,1,Credit Card,No,No,1,0
+CUST-10812,64,One Year,90.92,5857.51,66.6,0,Credit Card,Yes,Yes,0,0
+CUST-10813,50,Two Year,73.49,3864.95,36.0,1,Electronic Check,Yes,Yes,0,0
+CUST-10814,21,Two Year,53.61,1113.96,47.9,1,Mailed Check,No,Yes,0,0
+CUST-10815,57,Two Year,61.71,3636.53,67.8,0,Credit Card,Yes,Yes,0,0
+CUST-10816,61,Month-to-Month,66.77,3977.26,67.1,0,Credit Card,No,No,1,0
+CUST-10817,4,Month-to-Month,102.03,411.99,45.4,3,Credit Card,No,No,0,1
+CUST-10818,8,Month-to-Month,102.33,860.58,27.0,0,Electronic Check,Yes,Yes,0,0
+CUST-10819,48,Month-to-Month,42.22,2056.98,9.4,2,Bank Transfer,Yes,Yes,1,1
+CUST-10820,72,Month-to-Month,85.9,6341.52,44.8,1,Credit Card,Yes,Yes,1,0
+CUST-10821,2,Month-to-Month,73.82,154.3,76.1,0,Electronic Check,Yes,No,0,0
+CUST-10822,48,One Year,74.13,3739.89,32.4,1,Mailed Check,No,Yes,1,0
+CUST-10823,10,One Year,68.39,659.96,33.0,1,Bank Transfer,Yes,Yes,0,0
+CUST-10824,47,Two Year,36.68,1661.04,21.5,3,Bank Transfer,Yes,Yes,0,0
+CUST-10825,45,Month-to-Month,67.6,3060.43,34.0,3,Mailed Check,No,No,0,0
+CUST-10826,7,Month-to-Month,61.63,457.06,42.3,1,Mailed Check,Yes,No,1,0
+CUST-10827,50,Two Year,55.03,2748.25,14.7,2,Electronic Check,No,No,1,0
+CUST-10828,65,Two Year,33.37,2125.04,54.4,0,Credit Card,Yes,Yes,0,0
+CUST-10829,63,Two Year,75.27,4763.21,44.4,3,Credit Card,Yes,Yes,0,0
+CUST-10830,3,Two Year,90.31,256.77,102.2,2,Electronic Check,Yes,No,0,0
+CUST-10831,18,Two Year,77.21,1335.95,24.6,1,Electronic Check,No,Yes,0,0
+CUST-10832,18,Month-to-Month,108.3,1867.27,90.7,1,Electronic Check,No,Yes,1,1
+CUST-10833,33,Month-to-Month,73.12,2276.27,74.4,2,Bank Transfer,No,No,0,0
+CUST-10834,11,Month-to-Month,66.12,746.71,35.9,1,Bank Transfer,No,Yes,0,0
+CUST-10835,62,One Year,66.59,4042.11,36.4,1,Bank Transfer,No,Yes,0,0
+CUST-10836,56,Two Year,89.58,4816.95,33.9,2,Electronic Check,No,No,0,1
+CUST-10837,59,Month-to-Month,72.79,4300.92,28.3,3,Electronic Check,Yes,No,0,1
+CUST-10838,15,One Year,60.84,893.27,42.3,0,Credit Card,No,Yes,1,0
+CUST-10839,2,Month-to-Month,53.72,106.06,,1,Credit Card,No,Yes,0,1
+CUST-10840,66,Month-to-Month,88.8,5731.06,20.0,1,Mailed Check,No,No,0,0
+CUST-10841,21,Month-to-Month,86.5,1708.38,97.1,0,Mailed Check,Yes,Yes,0,0
+CUST-10842,48,Month-to-Month,98.85,4852.03,50.4,1,Mailed Check,Yes,Yes,1,1
+CUST-10843,66,Two Year,50.47,3175.4,40.0,2,Mailed Check,No,No,1,0
+CUST-10844,3,Month-to-Month,99.4,288.15,43.3,3,Mailed Check,Yes,No,0,1
+CUST-10845,1,Two Year,74.56,71.79,41.8,3,Credit Card,Yes,No,0,0
+CUST-10846,1,One Year,76.71,75.16,40.7,0,Electronic Check,No,Yes,1,0
+CUST-10847,12,Month-to-Month,113.98,1311.99,60.8,4,Electronic Check,Yes,Yes,0,1
+CUST-10848,4,Month-to-Month,48.52,190.52,37.7,1,Credit Card,Yes,No,0,0
+CUST-10849,60,Two Year,92.89,5401.69,69.6,0,Electronic Check,Yes,No,0,0
+CUST-10850,44,Month-to-Month,86.17,3591.84,55.7,0,Electronic Check,Yes,Yes,0,0
+CUST-10851,71,Two Year,56.55,4193.59,54.9,1,Mailed Check,No,No,1,0
+CUST-10852,58,Month-to-Month,79.41,4498.33,48.6,1,Electronic Check,No,Yes,1,0
+CUST-10853,70,One Year,84.95,5657.7,55.4,1,Mailed Check,No,No,0,1
+CUST-10854,18,Two Year,31.07,560.7,27.0,0,Bank Transfer,No,No,0,0
+CUST-10855,21,Month-to-Month,67.01,1343.59,64.5,1,Bank Transfer,No,No,1,1
+CUST-10856,62,Month-to-Month,42.27,2706.62,42.2,3,Bank Transfer,Yes,No,1,1
+CUST-10857,18,Two Year,34.12,581.85,29.8,0,Electronic Check,No,No,0,0
+CUST-10858,5,Month-to-Month,48.15,239.73,34.1,0,Bank Transfer,Yes,Yes,0,1
+CUST-10859,49,Month-to-Month,53.0,2735.31,37.4,1,Electronic Check,Yes,Yes,0,1
+CUST-10860,58,Month-to-Month,85.25,4742.15,51.4,0,Mailed Check,No,No,1,1
+CUST-10861,70,Month-to-Month,95.11,6419.12,53.2,2,Electronic Check,No,Yes,0,0
+CUST-10862,67,One Year,37.64,2552.28,23.0,1,Electronic Check,Yes,Yes,0,0
+CUST-10863,9,One Year,36.52,347.61,49.1,1,Bank Transfer,No,Yes,0,1
+CUST-10864,56,Month-to-Month,85.68,4732.35,67.5,1,Bank Transfer,Yes,No,0,0
+CUST-10865,61,Two Year,46.24,2870.95,72.9,1,Credit Card,Yes,Yes,0,0
+CUST-10866,51,Month-to-Month,56.3,2751.5,28.6,5,Bank Transfer,Yes,No,0,1
+CUST-10867,60,Month-to-Month,86.17,5257.93,64.5,0,Electronic Check,Yes,Yes,0,0
+CUST-10868,61,One Year,53.83,3186.17,5.0,2,Bank Transfer,Yes,Yes,0,0
+CUST-10869,33,Two Year,62.02,2074.48,59.3,2,Electronic Check,Yes,No,0,0
+CUST-10870,3,Month-to-Month,81.62,232.77,20.4,0,Electronic Check,Yes,Yes,1,0
+CUST-10871,33,Month-to-Month,54.97,1819.45,20.6,0,Electronic Check,Yes,Yes,0,0
+CUST-10872,15,Month-to-Month,88.43,1284.65,58.6,4,Electronic Check,No,Yes,0,0
+CUST-10873,9,Two Year,55.89,513.98,28.1,3,Electronic Check,No,No,0,0
+CUST-10874,9,Month-to-Month,67.31,623.79,29.4,1,Credit Card,No,Yes,0,0
+CUST-10875,51,Month-to-Month,70.7,3756.34,36.0,0,Electronic Check,Yes,Yes,0,0
+CUST-10876,37,One Year,83.08,3255.59,64.7,1,Electronic Check,No,Yes,0,0
+CUST-10877,39,Month-to-Month,92.0,3570.5,34.5,1,Credit Card,No,Yes,1,0
+CUST-10878,54,Month-to-Month,50.47,2781.17,37.6,1,Electronic Check,Yes,Yes,1,0
+CUST-10879,40,Month-to-Month,58.12,2190.45,33.8,2,Bank Transfer,Yes,No,0,1
+CUST-10880,46,Month-to-Month,70.08,3380.38,61.9,0,Mailed Check,Yes,Yes,1,0
+CUST-10881,7,Month-to-Month,105.05,745.56,74.7,0,Credit Card,Yes,Yes,0,1
+CUST-10882,62,Two Year,31.73,1948.69,5.0,3,Mailed Check,Yes,No,0,0
+CUST-10883,33,One Year,51.1,1673.01,59.8,3,Electronic Check,Yes,No,1,0
+CUST-10884,12,One Year,53.89,666.7,27.6,0,Electronic Check,Yes,Yes,0,0
+CUST-10885,59,Two Year,60.95,3739.95,47.1,2,Bank Transfer,No,Yes,0,0
+CUST-10886,53,Month-to-Month,54.87,3015.56,21.4,3,Bank Transfer,Yes,Yes,0,0
+CUST-10887,4,Month-to-Month,30.61,122.6,39.1,3,Bank Transfer,Yes,No,0,1
+CUST-10888,14,Two Year,65.86,907.78,95.1,1,Electronic Check,No,Yes,1,0
+CUST-10889,2,Month-to-Month,96.2,202.69,57.2,2,Bank Transfer,Yes,Yes,0,0
+CUST-10890,20,One Year,43.4,881.98,27.0,0,Credit Card,Yes,No,0,0
+CUST-10891,8,One Year,51.34,412.87,34.3,2,Electronic Check,Yes,Yes,0,0
+CUST-10892,52,Month-to-Month,107.54,5658.06,29.3,5,Electronic Check,Yes,Yes,1,0
+CUST-10893,38,Month-to-Month,35.9,1385.46,62.5,0,Mailed Check,Yes,Yes,0,0
+CUST-10894,71,Month-to-Month,69.38,5051.93,51.5,5,Electronic Check,Yes,No,0,0
+CUST-10895,54,Month-to-Month,68.49,3722.06,24.0,0,Bank Transfer,Yes,No,0,1
+CUST-10896,45,Month-to-Month,96.74,4549.38,34.5,2,Bank Transfer,No,No,0,1
+CUST-10897,37,Month-to-Month,99.37,3835.4,56.1,0,Bank Transfer,No,No,0,0
+CUST-10898,4,Two Year,66.0,262.17,62.7,0,Bank Transfer,Yes,Yes,0,0
+CUST-10899,6,Two Year,64.21,369.94,20.5,2,Mailed Check,Yes,No,0,0
+CUST-10900,45,Two Year,55.16,2505.03,62.6,0,Electronic Check,Yes,No,0,0
+CUST-10901,1,Month-to-Month,85.16,86.39,49.0,3,Electronic Check,No,No,0,1
+CUST-10902,4,Month-to-Month,45.92,184.2,18.5,0,Credit Card,No,No,0,1
+CUST-10903,16,Month-to-Month,38.79,649.73,25.2,2,Credit Card,Yes,Yes,0,0
+CUST-10904,64,Month-to-Month,94.68,5763.59,89.1,3,Electronic Check,Yes,Yes,0,0
+CUST-10905,34,Two Year,100.93,3344.08,28.6,0,Electronic Check,Yes,No,0,0
+CUST-10906,52,Month-to-Month,52.87,2869.92,24.9,0,Electronic Check,No,Yes,0,0
+CUST-10907,30,Month-to-Month,72.25,2281.79,65.3,3,Electronic Check,No,No,0,1
+CUST-10908,13,Two Year,37.33,480.98,38.4,0,Electronic Check,Yes,Yes,0,0
+CUST-10909,27,Month-to-Month,74.51,1937.57,31.3,2,Mailed Check,Yes,Yes,0,0
+CUST-10910,7,Month-to-Month,48.06,333.2,57.1,4,Electronic Check,Yes,No,0,1
+CUST-10911,56,Month-to-Month,109.94,6124.26,79.7,4,Mailed Check,No,No,0,0
+CUST-10912,14,One Year,68.96,967.71,51.8,2,Mailed Check,No,No,1,0
+CUST-10913,28,Two Year,67.75,1845.63,32.5,1,Electronic Check,Yes,Yes,0,0
+CUST-10914,71,Month-to-Month,70.69,4906.14,36.6,2,Bank Transfer,Yes,No,1,0
+CUST-10915,43,Two Year,58.3,2553.71,47.1,3,Credit Card,Yes,No,0,0
+CUST-10916,34,Two Year,60.39,2083.27,15.9,0,Bank Transfer,Yes,No,0,0
+CUST-10917,40,Two Year,61.48,2507.04,69.1,2,Electronic Check,No,No,0,0
+CUST-10918,57,Month-to-Month,52.05,2923.16,73.2,1,Electronic Check,Yes,No,0,1
+CUST-10919,19,Month-to-Month,74.73,1392.0,42.4,0,Electronic Check,No,Yes,0,0
+CUST-10920,46,Two Year,74.42,3362.33,54.2,2,Credit Card,Yes,No,0,0
+CUST-10921,63,Month-to-Month,55.87,3710.38,64.3,3,Mailed Check,Yes,No,1,0
+CUST-10922,42,One Year,58.77,2437.31,80.7,0,Bank Transfer,Yes,No,0,0
+CUST-10923,33,One Year,42.83,1431.39,67.1,0,Bank Transfer,Yes,Yes,1,0
+CUST-10924,11,Month-to-Month,79.73,879.43,14.2,0,Mailed Check,Yes,No,0,0
+CUST-10925,18,Two Year,31.2,586.95,25.6,4,Bank Transfer,No,No,0,0
+CUST-10926,69,Two Year,31.29,2125.1,42.0,3,Electronic Check,Yes,No,0,1
+CUST-10927,39,One Year,68.42,2647.29,35.1,0,Mailed Check,Yes,No,0,0
+CUST-10928,22,Month-to-Month,79.49,1820.72,84.5,2,Credit Card,Yes,Yes,1,0
+CUST-10929,31,Two Year,39.02,1160.41,67.2,2,Electronic Check,Yes,Yes,1,0
+CUST-10930,42,One Year,51.4,,22.7,1,Credit Card,No,No,1,0
+CUST-10931,39,One Year,48.5,1868.78,34.7,1,Mailed Check,No,Yes,1,0
+CUST-10932,51,Two Year,54.09,2919.4,24.9,1,Electronic Check,Yes,No,0,0
+CUST-10933,19,One Year,65.82,1283.8,40.1,6,Credit Card,No,No,0,1
+CUST-10934,47,Month-to-Month,35.64,1576.7,29.0,2,Electronic Check,No,No,1,1
+CUST-10935,32,Month-to-Month,58.06,1933.61,60.4,0,Electronic Check,No,Yes,0,0
+CUST-10936,68,Month-to-Month,56.25,3918.26,22.9,2,Electronic Check,Yes,No,1,0
+CUST-10937,12,Month-to-Month,89.26,1078.96,5.0,1,Bank Transfer,Yes,No,0,1
+CUST-10938,11,Month-to-Month,27.1,288.66,5.0,0,Mailed Check,Yes,Yes,0,0
+CUST-10939,34,One Year,45.48,1481.25,16.4,1,Electronic Check,No,No,0,1
+CUST-10940,37,Month-to-Month,101.66,3819.38,43.5,2,Electronic Check,No,No,0,1
+CUST-10941,50,Two Year,51.67,2564.88,,1,Electronic Check,Yes,No,0,0
+CUST-10942,30,Two Year,62.24,1948.23,21.2,0,Electronic Check,Yes,Yes,0,1
+CUST-10943,66,Month-to-Month,46.45,2978.28,13.0,0,Credit Card,No,Yes,0,0
+CUST-10944,35,One Year,61.23,2178.42,23.8,1,Bank Transfer,No,No,0,0
+CUST-10945,10,One Year,97.78,948.33,32.9,1,Bank Transfer,Yes,Yes,0,1
+CUST-10946,9,One Year,34.66,317.04,22.0,3,Credit Card,No,Yes,0,0
+CUST-10947,71,Month-to-Month,77.86,5228.45,36.3,1,Credit Card,Yes,No,0,1
+CUST-10948,10,Two Year,58.9,,55.4,0,Electronic Check,Yes,Yes,1,1
+CUST-10949,69,Two Year,39.39,2611.16,15.0,1,Electronic Check,Yes,No,0,0
+CUST-10950,21,One Year,59.55,1266.45,34.7,2,Mailed Check,No,No,0,0
+CUST-10951,7,Two Year,60.73,,31.4,1,Bank Transfer,No,No,0,1
+CUST-10952,22,Two Year,46.63,1059.29,53.5,1,Mailed Check,Yes,No,0,0
+CUST-10953,45,Month-to-Month,84.71,3635.65,47.6,1,Mailed Check,Yes,No,0,1
+CUST-10954,31,One Year,81.48,2542.92,70.5,0,Bank Transfer,Yes,Yes,0,0
+CUST-10955,57,Month-to-Month,30.39,1751.7,8.6,2,Mailed Check,Yes,Yes,0,0
+CUST-10956,44,Two Year,75.25,3121.12,46.4,0,Credit Card,Yes,No,0,0
+CUST-10957,29,Month-to-Month,103.99,2847.79,45.9,0,Electronic Check,Yes,Yes,0,1
+CUST-10958,46,Month-to-Month,57.47,2582.79,16.6,0,Electronic Check,Yes,Yes,0,1
+CUST-10959,70,Two Year,54.83,,38.8,1,Electronic Check,Yes,Yes,0,0
+CUST-10960,30,Month-to-Month,87.8,2780.23,86.4,2,Electronic Check,Yes,No,0,1
+CUST-10961,12,Two Year,40.95,467.27,18.3,0,Credit Card,No,Yes,0,0
+CUST-10962,30,Month-to-Month,72.41,2225.26,43.8,3,Bank Transfer,Yes,No,0,1
+CUST-10963,61,Two Year,63.47,3961.21,17.0,1,Bank Transfer,Yes,Yes,0,0
+CUST-10964,16,Two Year,31.15,508.54,5.0,5,Credit Card,No,No,0,0
+CUST-10965,69,Month-to-Month,64.7,4472.95,27.9,0,Electronic Check,Yes,Yes,0,0
+CUST-10966,43,One Year,80.74,3666.31,40.3,0,Bank Transfer,Yes,Yes,0,0
+CUST-10967,44,Month-to-Month,83.41,3670.82,42.1,1,Credit Card,Yes,No,0,1
+CUST-10968,23,One Year,85.59,2048.49,46.4,4,Electronic Check,Yes,No,1,1
+CUST-10969,67,One Year,69.93,4551.79,12.5,3,Electronic Check,Yes,Yes,0,1
+CUST-10970,3,Two Year,74.0,230.16,34.4,0,Electronic Check,Yes,No,0,1
+CUST-10971,22,Month-to-Month,96.72,2254.63,64.9,8,Electronic Check,Yes,No,0,1
+CUST-10972,31,Month-to-Month,56.72,1844.85,13.7,0,Bank Transfer,Yes,Yes,1,1
+CUST-10973,35,One Year,55.24,1887.94,33.2,0,Bank Transfer,Yes,No,0,0
+CUST-10974,35,One Year,40.93,1492.06,41.2,1,Bank Transfer,Yes,Yes,0,0
+CUST-10975,11,Month-to-Month,83.12,869.91,34.4,2,Electronic Check,Yes,No,1,1
+CUST-10976,17,Month-to-Month,88.39,1534.67,58.8,2,Bank Transfer,Yes,Yes,0,1
+CUST-10977,7,Month-to-Month,76.9,528.1,17.5,0,Bank Transfer,No,No,0,1
+CUST-10978,42,Two Year,69.29,2965.59,63.0,0,Electronic Check,Yes,Yes,0,0
+CUST-10979,26,Month-to-Month,101.7,2616.36,63.9,4,Bank Transfer,Yes,No,0,0
+CUST-10980,41,Month-to-Month,97.19,3750.02,56.1,1,Credit Card,Yes,No,0,0
+CUST-10981,43,Two Year,26.75,1113.16,52.9,1,Credit Card,Yes,No,0,0
+CUST-10982,51,Month-to-Month,107.74,5193.0,52.1,0,Electronic Check,No,No,0,0
+CUST-10983,40,One Year,49.76,1973.03,26.1,0,Credit Card,Yes,No,0,0
+CUST-10984,47,Month-to-Month,100.67,4924.58,83.7,1,Electronic Check,Yes,Yes,0,1
+CUST-10985,43,Two Year,27.5,1216.27,67.4,1,Electronic Check,No,Yes,1,0
+CUST-10986,47,One Year,53.06,2580.28,25.7,0,Electronic Check,No,Yes,0,0
+CUST-10987,45,Two Year,49.55,2311.95,36.1,0,Mailed Check,No,No,0,0
+CUST-10988,23,Month-to-Month,98.2,2223.89,76.3,0,Electronic Check,Yes,No,0,1
+CUST-10989,18,One Year,62.22,1120.77,41.2,3,Credit Card,Yes,No,0,0
+CUST-10990,57,One Year,72.26,4123.0,58.2,0,Electronic Check,No,No,0,0
+CUST-10991,25,Month-to-Month,77.76,1853.77,63.8,0,Mailed Check,Yes,No,0,1
+CUST-10992,40,Month-to-Month,72.65,2940.22,35.2,1,Credit Card,Yes,Yes,0,0
+CUST-10993,15,Month-to-Month,91.37,1406.76,61.4,0,Mailed Check,No,Yes,0,1
+CUST-10994,32,Two Year,65.43,2121.64,43.8,3,Electronic Check,Yes,No,1,0
+CUST-10995,39,One Year,47.34,1900.75,13.2,0,Electronic Check,Yes,Yes,0,0
+CUST-10996,46,One Year,43.29,1900.27,16.4,0,Credit Card,Yes,Yes,0,1
+CUST-10997,38,One Year,48.77,1911.4,25.0,2,Electronic Check,Yes,No,0,0
+CUST-10998,26,One Year,72.72,1824.5,65.0,3,Bank Transfer,Yes,No,0,1
+CUST-10999,70,Month-to-Month,59.08,,60.9,1,Mailed Check,No,No,0,0
+CUST-11000,37,Month-to-Month,84.42,3027.93,65.5,1,Credit Card,Yes,Yes,0,1
+CUST-11001,59,One Year,58.78,3464.69,50.4,3,Mailed Check,Yes,No,1,0
+CUST-11002,54,Month-to-Month,67.66,3648.06,52.9,2,Credit Card,Yes,Yes,0,1
+CUST-11003,41,Two Year,71.98,2869.32,51.7,1,Electronic Check,Yes,No,1,0
+CUST-11004,64,Two Year,55.27,,48.5,1,Credit Card,Yes,Yes,1,0
+CUST-11005,10,Month-to-Month,73.85,710.64,56.4,2,Electronic Check,No,No,0,1
+CUST-11006,67,One Year,39.2,2648.49,6.6,4,Bank Transfer,Yes,No,1,0
+CUST-11007,62,Month-to-Month,92.06,5990.61,37.4,1,Electronic Check,Yes,No,0,0
+CUST-11008,37,Two Year,40.77,1475.29,14.7,1,Electronic Check,No,Yes,0,0
+CUST-11009,53,Two Year,75.83,4022.88,69.7,2,Credit Card,Yes,No,0,0
+CUST-11010,38,Two Year,57.16,2266.4,74.1,1,Electronic Check,No,Yes,0,0
+CUST-11011,20,Month-to-Month,64.03,1273.3,5.0,4,Electronic Check,Yes,No,0,1
+CUST-11012,58,Month-to-Month,92.53,5580.07,84.7,1,Bank Transfer,Yes,Yes,1,1
+CUST-11013,18,Month-to-Month,92.29,1650.53,55.0,0,Electronic Check,No,Yes,0,1
+CUST-11014,23,Month-to-Month,103.23,2357.26,77.4,1,Credit Card,Yes,No,0,1
+CUST-11015,38,Month-to-Month,45.97,1675.01,47.2,1,Electronic Check,Yes,No,0,0
+CUST-11016,61,Month-to-Month,59.67,3476.07,70.7,1,Electronic Check,Yes,No,0,0
+CUST-11017,28,Two Year,47.72,1354.04,41.9,0,Electronic Check,No,Yes,0,0
+CUST-11018,36,Month-to-Month,28.28,1058.07,5.0,1,Bank Transfer,Yes,No,0,1
+CUST-11019,3,Month-to-Month,84.86,243.44,48.6,0,Mailed Check,Yes,Yes,1,1
+CUST-11020,9,Two Year,64.83,612.18,54.0,1,Electronic Check,No,Yes,0,1
+CUST-11021,5,One Year,40.3,,30.8,1,Mailed Check,No,No,0,0
+CUST-11022,6,One Year,56.72,337.27,,0,Credit Card,Yes,Yes,0,1
+CUST-11023,63,One Year,84.42,5570.21,49.2,3,Bank Transfer,Yes,No,0,1
+CUST-11024,61,Two Year,60.82,3886.45,30.4,1,Bank Transfer,Yes,Yes,1,0
+CUST-11025,60,One Year,61.49,3700.41,20.8,0,Bank Transfer,Yes,Yes,0,0
+CUST-11026,5,One Year,65.81,320.24,36.2,2,Bank Transfer,Yes,No,0,1
+CUST-11027,6,One Year,73.29,422.43,50.7,1,Credit Card,Yes,Yes,0,0
+CUST-11028,21,Month-to-Month,71.12,1452.58,6.7,3,Credit Card,Yes,No,1,1
+CUST-11029,41,Month-to-Month,70.9,3004.79,30.2,1,Electronic Check,Yes,No,0,1
+CUST-11030,25,Month-to-Month,109.73,2685.51,19.5,1,Electronic Check,No,Yes,0,1
+CUST-11031,36,Month-to-Month,68.9,2538.31,32.8,1,Bank Transfer,Yes,No,0,1
+CUST-11032,13,Two Year,54.5,682.59,64.0,2,Electronic Check,No,Yes,0,0
+CUST-11033,53,Month-to-Month,65.62,3468.89,20.2,0,Electronic Check,No,Yes,0,0
+CUST-11034,23,Month-to-Month,65.39,1477.28,57.9,1,Electronic Check,Yes,Yes,0,1
+CUST-11035,5,Month-to-Month,45.32,226.7,93.8,1,Electronic Check,No,No,0,1
+CUST-11036,54,Two Year,33.94,1848.14,61.9,1,Bank Transfer,No,No,1,0
+CUST-11037,66,Month-to-Month,54.27,3792.83,42.7,0,Credit Card,Yes,No,0,0
+CUST-11038,2,One Year,71.92,150.74,63.3,1,Credit Card,No,No,1,0
+CUST-11039,32,Two Year,49.69,1627.45,11.0,1,Electronic Check,Yes,Yes,0,0
+CUST-11040,60,Month-to-Month,43.84,2521.1,5.0,0,Credit Card,No,No,0,0
+CUST-11041,51,One Year,53.18,,40.2,4,Credit Card,Yes,No,0,0
+CUST-11042,62,Month-to-Month,51.4,3336.93,47.0,2,Bank Transfer,Yes,No,0,0
+CUST-11043,30,Month-to-Month,71.24,2236.38,67.8,1,Credit Card,Yes,No,0,0
+CUST-11044,27,One Year,61.55,1657.67,31.2,0,Credit Card,No,No,0,0
+CUST-11045,52,Two Year,72.37,3614.53,50.2,1,Credit Card,Yes,Yes,0,0
+CUST-11046,12,Month-to-Month,75.14,929.21,50.5,2,Mailed Check,Yes,No,0,1
+CUST-11047,18,One Year,81.47,1446.84,46.9,2,Bank Transfer,Yes,No,0,1
+CUST-11048,44,Month-to-Month,84.24,3637.43,49.0,1,Credit Card,Yes,No,1,1
+CUST-11049,49,One Year,67.55,3266.57,27.5,1,Credit Card,No,Yes,0,1
+CUST-11050,9,One Year,58.18,527.33,47.0,2,Electronic Check,No,No,0,1
+CUST-11051,37,One Year,62.42,2263.4,46.7,2,Mailed Check,Yes,Yes,0,0
+CUST-11052,27,One Year,77.83,2149.3,39.4,1,Electronic Check,Yes,No,0,0
+CUST-11053,37,Month-to-Month,85.28,3211.29,64.2,3,Electronic Check,Yes,No,0,1
+CUST-11054,70,One Year,86.38,6053.03,71.8,0,Mailed Check,Yes,Yes,0,0
+CUST-11055,6,One Year,70.81,402.12,59.3,0,Bank Transfer,No,No,0,0
+CUST-11056,72,One Year,62.24,4716.03,21.9,0,Electronic Check,No,Yes,0,0
+CUST-11057,33,Month-to-Month,85.8,2801.4,53.0,0,Electronic Check,Yes,No,0,0
+CUST-11058,56,Month-to-Month,90.96,5062.86,34.6,0,Electronic Check,Yes,No,0,1
+CUST-11059,31,Month-to-Month,84.59,2608.45,52.5,1,Credit Card,Yes,Yes,1,1
+CUST-11060,23,Month-to-Month,70.54,1596.14,27.5,0,Electronic Check,Yes,No,0,1
+CUST-11061,56,Month-to-Month,92.8,5305.68,79.0,1,Mailed Check,Yes,Yes,0,0
+CUST-11062,50,Month-to-Month,60.28,2838.19,57.8,3,Mailed Check,No,No,0,0
+CUST-11063,11,One Year,44.07,506.5,59.5,2,Credit Card,Yes,No,0,0
+CUST-11064,51,Month-to-Month,20.0,971.34,49.0,2,Credit Card,No,Yes,0,0
+CUST-11065,55,Two Year,68.84,4013.24,39.7,2,Electronic Check,Yes,No,0,0
+CUST-11066,28,One Year,68.65,1951.74,36.5,2,Electronic Check,Yes,No,0,0
+CUST-11067,67,One Year,54.71,3474.78,75.0,0,Bank Transfer,Yes,No,0,0
+CUST-11068,47,Month-to-Month,40.52,1918.71,31.9,2,Electronic Check,Yes,No,0,1
+CUST-11069,25,Month-to-Month,64.35,1576.18,16.4,2,Electronic Check,Yes,No,1,1
+CUST-11070,1,One Year,78.95,83.24,68.8,2,Electronic Check,Yes,No,0,0
+CUST-11071,49,Two Year,53.88,2721.06,42.7,0,Electronic Check,No,Yes,0,0
+CUST-11072,16,Month-to-Month,83.37,1335.04,80.3,0,Credit Card,Yes,Yes,0,0
+CUST-11073,55,One Year,79.46,4333.47,53.7,3,Bank Transfer,No,No,0,0
+CUST-11074,38,One Year,61.56,2478.48,42.1,2,Bank Transfer,No,Yes,0,0
+CUST-11075,34,One Year,44.93,1558.3,67.2,2,Credit Card,Yes,No,1,0
+CUST-11076,12,Month-to-Month,93.15,1119.67,22.8,0,Bank Transfer,Yes,Yes,0,1
+CUST-11077,52,Month-to-Month,77.66,3988.86,36.5,1,Credit Card,Yes,No,0,0
+CUST-11078,12,Month-to-Month,61.35,720.7,24.7,1,Bank Transfer,Yes,No,0,1
+CUST-11079,31,Two Year,61.13,1941.74,5.0,0,Credit Card,No,Yes,0,0
+CUST-11080,61,Month-to-Month,87.47,5391.94,69.1,2,Electronic Check,No,Yes,0,1
+CUST-11081,67,Month-to-Month,57.62,4021.84,,1,Mailed Check,Yes,No,1,0
+CUST-11082,72,Two Year,46.14,3343.43,55.3,0,Electronic Check,Yes,No,0,0
+CUST-11083,69,Month-to-Month,69.05,4811.52,52.9,1,Electronic Check,No,No,0,0
+CUST-11084,41,Month-to-Month,74.14,3031.48,59.1,2,Electronic Check,No,No,0,1
+CUST-11085,15,Month-to-Month,57.83,894.79,32.1,1,Credit Card,Yes,No,0,1
+CUST-11086,61,Month-to-Month,42.67,2576.32,20.6,1,Credit Card,No,Yes,0,0
+CUST-11087,58,Month-to-Month,85.37,5160.57,52.7,1,Credit Card,Yes,No,0,0
+CUST-11088,72,Month-to-Month,93.35,6581.7,72.1,3,Mailed Check,Yes,Yes,0,1
+CUST-11089,47,One Year,50.43,2425.0,37.6,1,Electronic Check,Yes,Yes,0,0
+CUST-11090,11,One Year,66.6,767.15,30.3,3,Credit Card,Yes,No,0,0
+CUST-11091,37,Month-to-Month,95.5,3647.59,30.4,1,Electronic Check,No,No,1,0
+CUST-11092,33,One Year,86.12,2788.28,55.2,1,Bank Transfer,Yes,No,0,0
+CUST-11093,61,Month-to-Month,68.5,4281.96,33.9,2,Electronic Check,Yes,No,0,1
+CUST-11094,29,Two Year,23.97,670.69,,2,Electronic Check,Yes,No,0,0
+CUST-11095,24,Month-to-Month,77.46,1760.47,43.3,1,Credit Card,Yes,Yes,0,1
+CUST-11096,6,One Year,37.18,230.88,25.1,1,Bank Transfer,Yes,No,0,1
+CUST-11097,61,Month-to-Month,77.72,4916.15,54.1,0,Bank Transfer,Yes,No,0,0
+CUST-11098,55,One Year,77.3,4008.11,59.1,6,Credit Card,No,No,0,0
+CUST-11099,3,Month-to-Month,56.51,178.64,80.1,2,Bank Transfer,Yes,No,0,0
+CUST-11100,32,One Year,59.82,1901.81,57.1,1,Credit Card,No,No,0,0
+CUST-11101,35,Month-to-Month,84.48,3100.6,82.4,2,Electronic Check,Yes,No,0,1
+CUST-11102,34,Two Year,77.08,2711.35,31.6,1,Electronic Check,No,No,1,0
+CUST-11103,67,Month-to-Month,78.0,5477.26,16.3,2,Electronic Check,No,No,0,0
+CUST-11104,11,One Year,94.85,1085.09,53.9,4,Electronic Check,Yes,No,0,1
+CUST-11105,23,Two Year,41.07,998.34,52.5,2,Credit Card,Yes,Yes,0,0
+CUST-11106,14,Two Year,69.56,988.93,59.4,0,Credit Card,No,No,0,0
+CUST-11107,18,Month-to-Month,62.79,1093.23,67.2,1,Credit Card,Yes,Yes,0,0
+CUST-11108,66,Month-to-Month,95.96,6249.43,5.0,3,Credit Card,No,No,0,1
+CUST-11109,68,Month-to-Month,98.2,6879.43,80.4,2,Bank Transfer,Yes,No,1,0
+CUST-11110,4,Month-to-Month,70.73,271.27,52.5,0,Bank Transfer,Yes,No,0,1
+CUST-11111,46,One Year,54.62,2642.12,9.2,0,Electronic Check,Yes,Yes,0,0
+CUST-11112,17,Two Year,48.7,798.62,52.5,1,Electronic Check,No,No,0,0
+CUST-11113,14,Two Year,58.13,850.54,44.7,3,Credit Card,Yes,No,0,0
+CUST-11114,22,One Year,56.77,1246.5,,2,Credit Card,No,Yes,0,0
+CUST-11115,14,One Year,93.43,1361.48,73.7,3,Electronic Check,No,No,0,0
+CUST-11116,36,Two Year,56.64,2151.18,49.4,2,Electronic Check,Yes,Yes,0,0
+CUST-11117,72,Two Year,71.33,5087.78,16.5,1,Bank Transfer,Yes,No,0,0
+CUST-11118,43,Month-to-Month,73.49,3234.62,43.9,2,Bank Transfer,Yes,Yes,0,0
+CUST-11119,53,One Year,43.57,2233.48,5.0,2,Electronic Check,Yes,No,0,0
+CUST-11120,36,Two Year,43.74,1631.48,49.3,4,Credit Card,No,No,0,1
+CUST-11121,2,Month-to-Month,118.44,245.97,90.4,1,Mailed Check,Yes,No,0,1
+CUST-11122,7,Month-to-Month,80.21,547.67,24.2,1,Electronic Check,Yes,Yes,0,0
+CUST-11123,20,Two Year,49.82,939.5,25.0,2,Mailed Check,No,No,0,0
+CUST-11124,18,Two Year,39.75,709.59,17.3,2,Electronic Check,Yes,No,0,0
+CUST-11125,61,Two Year,77.86,4561.38,39.2,2,Credit Card,Yes,Yes,0,0
+CUST-11126,61,Two Year,71.8,4547.22,54.4,1,Credit Card,Yes,Yes,0,0
+CUST-11127,62,Month-to-Month,45.98,2769.03,28.2,0,Electronic Check,Yes,Yes,0,0
+CUST-11128,46,Month-to-Month,67.83,3286.31,57.8,2,Mailed Check,No,No,0,0
+CUST-11129,41,One Year,64.11,2777.33,64.7,0,Credit Card,Yes,Yes,1,0
+CUST-11130,47,One Year,75.51,3723.08,69.5,4,Mailed Check,Yes,No,1,0
+CUST-11131,30,Month-to-Month,62.08,1884.66,20.4,1,Electronic Check,Yes,No,0,0
+CUST-11132,49,One Year,75.04,3574.34,,3,Mailed Check,Yes,No,0,1
+CUST-11133,58,Month-to-Month,86.21,,80.5,1,Mailed Check,Yes,No,0,0
+CUST-11134,55,One Year,56.61,3188.87,71.9,4,Credit Card,Yes,No,0,1
+CUST-11135,45,Month-to-Month,71.17,3386.03,42.8,0,Electronic Check,No,Yes,0,0
+CUST-11136,5,Month-to-Month,91.78,452.14,38.1,3,Bank Transfer,No,No,0,1
+CUST-11137,53,Month-to-Month,66.21,3323.33,24.5,0,Credit Card,Yes,Yes,0,0
+CUST-11138,27,Month-to-Month,40.62,1162.33,13.2,1,Mailed Check,No,Yes,0,0
+CUST-11139,54,Two Year,45.63,2564.04,37.2,1,Credit Card,Yes,No,0,0
+CUST-11140,39,Month-to-Month,76.18,2871.72,64.6,1,Electronic Check,No,Yes,0,1
+CUST-11141,64,Month-to-Month,42.46,2791.02,62.0,2,Electronic Check,Yes,Yes,0,0
+CUST-11142,25,One Year,79.9,1877.82,39.3,3,Bank Transfer,Yes,No,1,0
+CUST-11143,68,One Year,72.5,4964.2,45.6,0,Mailed Check,Yes,Yes,0,0
+CUST-11144,61,Month-to-Month,105.52,6330.78,55.8,1,Electronic Check,Yes,Yes,0,0
+CUST-11145,24,Month-to-Month,114.97,2719.99,48.5,1,Bank Transfer,No,No,0,1
+CUST-11146,35,Month-to-Month,56.95,1932.14,55.6,2,Mailed Check,Yes,No,0,1
+CUST-11147,39,One Year,53.8,2041.51,47.1,1,Electronic Check,Yes,No,0,0
+CUST-11148,56,Month-to-Month,58.71,3269.88,44.4,0,Electronic Check,Yes,Yes,0,0
+CUST-11149,50,Month-to-Month,70.43,3415.07,52.8,0,Bank Transfer,No,No,1,0
+CUST-11150,62,Month-to-Month,108.46,6697.44,71.3,0,Bank Transfer,No,No,0,0
+CUST-11151,27,One Year,82.07,2236.46,61.8,0,Electronic Check,Yes,Yes,0,0
+CUST-11152,37,Month-to-Month,70.85,2687.86,29.0,0,Bank Transfer,Yes,Yes,0,0
+CUST-11153,32,Two Year,54.37,1776.82,58.0,1,Credit Card,Yes,Yes,1,0
+CUST-11154,66,Month-to-Month,96.63,6180.12,59.9,0,Mailed Check,No,No,0,0
+CUST-11155,22,One Year,72.77,1512.41,37.8,0,Mailed Check,No,Yes,1,0
+CUST-11156,43,Month-to-Month,68.03,3042.07,49.5,0,Bank Transfer,Yes,No,0,1
+CUST-11157,9,Month-to-Month,75.17,706.76,54.2,1,Credit Card,No,No,0,1
+CUST-11158,62,Month-to-Month,64.1,4202.58,65.1,0,Electronic Check,Yes,Yes,1,1
+CUST-11159,28,Two Year,43.16,1275.15,15.2,2,Credit Card,No,No,0,1
+CUST-11160,25,Two Year,59.77,1518.24,68.4,1,Electronic Check,Yes,Yes,0,0
+CUST-11161,42,Month-to-Month,50.58,2224.87,39.2,0,Bank Transfer,Yes,Yes,1,0
+CUST-11162,36,Month-to-Month,113.68,4066.95,50.7,6,Electronic Check,Yes,No,0,1
+CUST-11163,62,Two Year,51.22,3285.14,28.2,2,Credit Card,Yes,No,0,0
+CUST-11164,39,One Year,71.34,2934.28,25.9,0,Electronic Check,No,No,1,0
+CUST-11165,38,Month-to-Month,78.7,3096.93,13.7,3,Electronic Check,Yes,No,1,1
+CUST-11166,8,Month-to-Month,66.93,530.03,58.0,1,Electronic Check,No,Yes,1,1
+CUST-11167,2,One Year,76.66,151.07,87.4,2,Credit Card,No,No,1,1
+CUST-11168,29,One Year,82.48,2332.09,17.5,1,Bank Transfer,No,Yes,0,1
+CUST-11169,72,One Year,70.66,5006.36,26.7,1,Electronic Check,No,No,1,0
+CUST-11170,67,Two Year,48.85,,53.1,1,Mailed Check,Yes,No,0,0
+CUST-11171,46,Month-to-Month,71.79,3382.19,45.2,1,Mailed Check,Yes,Yes,0,0
+CUST-11172,46,Month-to-Month,62.13,,59.4,6,Electronic Check,Yes,No,0,1
+CUST-11173,29,Month-to-Month,54.13,1609.62,37.9,0,Bank Transfer,Yes,No,0,0
+CUST-11174,13,Month-to-Month,61.29,785.24,30.8,2,Credit Card,No,No,0,0
+CUST-11175,1,Month-to-Month,55.3,55.68,35.8,0,Electronic Check,Yes,Yes,1,0
+CUST-11176,25,Month-to-Month,68.44,1684.38,5.0,0,Credit Card,Yes,Yes,0,1
+CUST-11177,23,Month-to-Month,83.78,1931.94,27.5,1,Electronic Check,Yes,Yes,0,0
+CUST-11178,14,One Year,20.0,287.72,47.0,0,Mailed Check,Yes,Yes,0,0
+CUST-11179,19,Month-to-Month,111.54,2178.04,83.9,3,Mailed Check,No,No,0,1
+CUST-11180,2,Month-to-Month,36.21,74.62,61.8,3,Bank Transfer,Yes,Yes,0,1
+CUST-11181,44,One Year,92.75,4027.64,,0,Credit Card,No,Yes,0,0
+CUST-11182,67,One Year,48.35,3313.5,5.0,2,Credit Card,No,No,0,0
+CUST-11183,50,One Year,66.4,3215.9,31.5,1,Mailed Check,No,Yes,0,0
+CUST-11184,33,Two Year,60.18,1980.56,68.6,1,Electronic Check,Yes,No,0,0
+CUST-11185,31,One Year,43.01,1346.61,68.5,2,Electronic Check,No,No,0,0
+CUST-11186,23,Month-to-Month,79.11,1860.25,75.9,2,Credit Card,Yes,Yes,0,0
+CUST-11187,11,Month-to-Month,62.61,722.76,38.2,1,Electronic Check,Yes,No,0,1
+CUST-11188,44,One Year,61.08,2624.56,16.2,1,Electronic Check,No,Yes,0,0
+CUST-11189,41,Month-to-Month,42.18,1801.04,35.0,1,Electronic Check,No,No,0,1
+CUST-11190,1,Month-to-Month,89.98,87.94,52.8,4,Credit Card,Yes,No,0,1
+CUST-11191,30,Month-to-Month,75.58,2281.52,78.8,2,Electronic Check,No,No,0,1
+CUST-11192,21,Month-to-Month,67.23,1467.42,49.1,0,Electronic Check,Yes,No,0,0
+CUST-11193,13,Month-to-Month,71.81,958.53,46.5,2,Electronic Check,Yes,No,0,1
+CUST-11194,51,Month-to-Month,73.13,3892.03,48.1,1,Credit Card,No,No,0,0
+CUST-11195,38,Two Year,48.62,1917.37,46.0,1,Mailed Check,Yes,Yes,0,0
+CUST-11196,46,Two Year,46.52,2082.49,49.8,1,Electronic Check,No,Yes,0,0
+CUST-11197,52,Month-to-Month,97.96,5395.24,,2,Bank Transfer,Yes,No,1,1
+CUST-11198,71,Two Year,44.89,3354.33,15.6,2,Bank Transfer,No,No,0,0
+CUST-11199,58,Month-to-Month,87.34,5023.27,79.0,2,Electronic Check,No,No,0,0
+CUST-11200,45,Two Year,63.27,,10.3,2,Bank Transfer,No,No,1,0
+CUST-11201,64,Two Year,44.9,2805.84,69.5,2,Bank Transfer,Yes,Yes,0,0
+CUST-11202,35,Month-to-Month,53.31,1941.12,5.0,1,Credit Card,No,Yes,0,0
+CUST-11203,71,One Year,74.9,5605.62,35.5,3,Electronic Check,Yes,No,1,0
+CUST-11204,55,Two Year,63.23,3616.06,62.6,0,Electronic Check,No,Yes,0,0
+CUST-11205,47,Two Year,86.32,4006.77,51.2,0,Mailed Check,Yes,No,1,0
+CUST-11206,66,Two Year,52.44,3276.86,13.0,0,Bank Transfer,Yes,No,0,1
+CUST-11207,38,One Year,72.86,2774.52,,4,Mailed Check,No,No,0,1
+CUST-11208,52,Month-to-Month,76.75,3931.8,49.2,2,Mailed Check,Yes,No,0,1
+CUST-11209,21,Two Year,58.36,1170.11,37.1,3,Electronic Check,Yes,No,0,0
+CUST-11210,70,One Year,42.73,2849.63,23.5,3,Bank Transfer,No,No,1,0
+CUST-11211,45,One Year,72.86,3142.19,45.8,0,Credit Card,Yes,Yes,0,0
+CUST-11212,57,Month-to-Month,48.32,,26.3,2,Bank Transfer,Yes,No,0,0
+CUST-11213,34,One Year,69.59,2438.12,94.0,1,Electronic Check,Yes,No,0,0
+CUST-11214,63,Month-to-Month,74.94,4654.2,42.4,2,Electronic Check,Yes,Yes,0,0
+CUST-11215,6,One Year,74.7,444.81,39.7,2,Bank Transfer,Yes,No,0,0
+CUST-11216,9,Month-to-Month,75.3,685.7,36.5,0,Bank Transfer,Yes,No,0,1
+CUST-11217,37,One Year,74.27,2899.72,82.5,0,Credit Card,Yes,Yes,0,0
+CUST-11218,53,Two Year,78.1,4266.69,15.6,3,Electronic Check,Yes,No,1,1
+CUST-11219,59,Month-to-Month,60.84,3652.33,49.5,0,Electronic Check,Yes,No,0,0
+CUST-11220,32,Month-to-Month,83.79,2759.73,45.5,2,Mailed Check,No,No,0,1
+CUST-11221,47,Month-to-Month,70.29,3390.57,17.1,0,Credit Card,No,Yes,0,0
+CUST-11222,40,Two Year,61.17,2502.66,26.0,1,Credit Card,Yes,No,0,0
+CUST-11223,70,One Year,56.15,3928.81,47.0,0,Credit Card,Yes,No,0,0
+CUST-11224,48,Month-to-Month,58.64,2837.3,24.2,2,Credit Card,No,No,0,1
+CUST-11225,31,Month-to-Month,45.62,1407.68,42.2,1,Credit Card,Yes,Yes,0,1
+CUST-11226,70,Month-to-Month,72.9,5038.68,81.1,3,Credit Card,Yes,Yes,1,1
+CUST-11227,8,Month-to-Month,53.15,413.5,43.0,1,Bank Transfer,Yes,No,1,1
+CUST-11228,71,Two Year,63.03,4397.38,14.0,2,Mailed Check,Yes,No,1,0
+CUST-11229,12,One Year,86.9,1033.86,34.5,0,Mailed Check,No,Yes,1,0
+CUST-11230,21,Month-to-Month,44.0,932.8,30.7,0,Credit Card,No,Yes,0,1
+CUST-11231,60,Two Year,26.3,1577.98,23.2,0,Credit Card,No,No,0,0
+CUST-11232,53,Month-to-Month,78.87,3983.45,51.6,2,Bank Transfer,Yes,No,1,0
+CUST-11233,70,Two Year,47.09,3233.0,43.7,0,Bank Transfer,Yes,No,1,0
+CUST-11234,54,Month-to-Month,57.37,3051.95,75.7,0,Credit Card,Yes,No,1,0
+CUST-11235,46,One Year,58.75,2769.61,41.5,1,Bank Transfer,Yes,No,0,0
+CUST-11236,25,Two Year,85.72,2100.03,28.0,1,Bank Transfer,Yes,No,0,0
+CUST-11237,1,Month-to-Month,63.65,59.89,66.4,3,Bank Transfer,No,Yes,1,1
+CUST-11238,9,One Year,36.54,312.46,59.0,2,Bank Transfer,Yes,No,1,0
+CUST-11239,22,Two Year,75.98,1670.96,,1,Electronic Check,No,Yes,0,0
+CUST-11240,3,Month-to-Month,46.56,134.46,32.4,2,Credit Card,Yes,No,1,1
+CUST-11241,37,Month-to-Month,55.84,2064.75,53.0,0,Credit Card,Yes,Yes,0,1
+CUST-11242,56,One Year,44.23,2498.94,32.3,0,Electronic Check,No,No,1,0
+CUST-11243,70,Month-to-Month,75.94,5592.29,6.5,0,Mailed Check,No,No,0,0
+CUST-11244,36,Month-to-Month,94.88,3479.45,65.5,0,Credit Card,Yes,Yes,1,0
+CUST-11245,64,Month-to-Month,59.44,3590.08,59.6,3,Electronic Check,Yes,No,0,1
+CUST-11246,71,One Year,82.04,5741.47,78.5,2,Bank Transfer,Yes,Yes,0,0
+CUST-11247,62,Month-to-Month,73.95,,32.3,2,Bank Transfer,Yes,No,0,1
+CUST-11248,34,Month-to-Month,59.03,1949.35,46.2,3,Bank Transfer,Yes,No,0,0
+CUST-11249,24,Two Year,51.54,1300.04,44.0,2,Credit Card,Yes,Yes,0,0
+CUST-11250,71,One Year,54.99,3917.88,42.0,3,Mailed Check,Yes,No,1,0
+CUST-11251,18,Two Year,60.0,1027.18,44.3,2,Credit Card,Yes,No,0,0
+CUST-11252,30,Month-to-Month,76.76,2231.41,48.6,1,Credit Card,No,Yes,1,1
+CUST-11253,6,Two Year,39.63,249.37,39.1,4,Electronic Check,No,No,0,1
+CUST-11254,58,One Year,58.25,3577.75,56.2,1,Bank Transfer,Yes,No,0,0
+CUST-11255,47,Month-to-Month,68.57,3363.18,69.4,1,Bank Transfer,Yes,No,0,1
+CUST-11256,7,Two Year,60.09,411.58,26.9,1,Credit Card,Yes,Yes,0,1
+CUST-11257,16,Month-to-Month,77.35,1277.52,44.6,1,Credit Card,No,No,0,1
+CUST-11258,40,Month-to-Month,61.55,2379.93,34.1,0,Bank Transfer,No,Yes,0,0
+CUST-11259,39,Month-to-Month,57.63,2216.42,29.9,1,Bank Transfer,No,No,1,1
+CUST-11260,58,One Year,98.54,5850.55,23.2,3,Electronic Check,Yes,No,0,0
+CUST-11261,20,Month-to-Month,89.21,1884.59,52.7,1,Mailed Check,Yes,No,1,1
+CUST-11262,67,Month-to-Month,79.34,5276.99,58.4,2,Bank Transfer,Yes,Yes,0,0
+CUST-11263,33,Month-to-Month,66.44,2191.42,41.2,1,Mailed Check,Yes,Yes,0,0
+CUST-11264,60,Month-to-Month,65.72,3810.79,43.8,3,Mailed Check,No,No,0,1
+CUST-11265,18,Month-to-Month,87.44,1555.64,60.0,0,Mailed Check,Yes,Yes,0,0
+CUST-11266,3,One Year,57.62,163.8,69.4,3,Bank Transfer,Yes,No,0,0
+CUST-11267,4,Month-to-Month,90.35,376.95,44.2,0,Credit Card,Yes,No,0,1
+CUST-11268,27,Month-to-Month,42.27,1076.01,12.4,1,Electronic Check,Yes,No,0,1
+CUST-11269,69,One Year,63.83,4501.27,41.5,0,Credit Card,Yes,Yes,0,0
+CUST-11270,4,Month-to-Month,66.74,259.7,82.0,0,Bank Transfer,Yes,Yes,0,1
+CUST-11271,27,One Year,72.33,1947.31,23.1,0,Credit Card,No,No,0,0
+CUST-11272,8,Month-to-Month,106.19,827.25,71.2,2,Mailed Check,No,No,0,1
+CUST-11273,68,Month-to-Month,88.72,5960.62,75.2,1,Electronic Check,No,Yes,1,0
+CUST-11274,49,Month-to-Month,82.42,4061.25,5.0,0,Credit Card,No,Yes,0,0
+CUST-11275,55,Month-to-Month,42.48,2375.9,44.1,1,Credit Card,No,Yes,0,0
+CUST-11276,52,Month-to-Month,78.82,4315.19,60.7,2,Credit Card,Yes,No,0,1
+CUST-11277,48,Two Year,68.4,3217.09,39.6,1,Electronic Check,Yes,Yes,0,0
+CUST-11278,56,Month-to-Month,61.3,3467.76,29.5,2,Electronic Check,Yes,Yes,0,1
+CUST-11279,1,One Year,49.21,51.58,26.4,2,Bank Transfer,Yes,No,1,1
+CUST-11280,63,One Year,57.17,3511.05,34.4,2,Credit Card,Yes,Yes,0,0
+CUST-11281,54,Month-to-Month,91.65,5165.9,47.0,1,Electronic Check,Yes,Yes,0,0
+CUST-11282,54,Month-to-Month,41.15,2344.11,25.6,5,Electronic Check,No,No,0,0
+CUST-11283,29,Month-to-Month,77.35,2336.69,41.2,2,Credit Card,Yes,No,0,1
+CUST-11284,58,Month-to-Month,60.18,3519.7,65.9,1,Electronic Check,Yes,Yes,0,0
+CUST-11285,28,Month-to-Month,68.63,1972.86,20.7,1,Bank Transfer,Yes,No,0,0
+CUST-11286,4,Two Year,77.44,309.06,13.1,1,Bank Transfer,Yes,Yes,1,0
+CUST-11287,66,Two Year,47.0,3138.2,61.6,0,Electronic Check,No,Yes,0,0
+CUST-11288,17,Month-to-Month,78.96,1418.75,44.8,3,Credit Card,Yes,No,0,1
+CUST-11289,8,One Year,87.78,681.27,44.0,2,Electronic Check,No,No,0,0
+CUST-11290,45,One Year,50.84,2368.11,36.6,2,Electronic Check,No,No,1,0
+CUST-11291,17,Month-to-Month,67.53,1148.87,,1,Mailed Check,Yes,No,0,1
+CUST-11292,62,Two Year,71.62,4268.26,35.6,0,Credit Card,Yes,Yes,0,0
+CUST-11293,32,One Year,40.29,1311.49,45.2,1,Mailed Check,Yes,No,1,0
+CUST-11294,1,Two Year,65.09,67.37,24.5,2,Electronic Check,Yes,No,0,0
+CUST-11295,69,Two Year,51.36,3573.08,32.9,2,Electronic Check,Yes,Yes,1,0
+CUST-11296,38,Month-to-Month,65.0,2570.02,5.0,3,Credit Card,No,No,0,0
+CUST-11297,19,Month-to-Month,104.62,1955.79,81.1,1,Credit Card,Yes,Yes,0,0
+CUST-11298,49,One Year,102.35,5264.16,53.3,2,Mailed Check,No,No,1,0
+CUST-11299,39,Month-to-Month,69.11,2743.26,58.6,1,Electronic Check,Yes,No,0,0
+CUST-11300,3,Month-to-Month,78.63,244.47,58.1,0,Mailed Check,No,Yes,0,1
+CUST-11301,55,Two Year,51.06,2731.8,49.9,2,Mailed Check,Yes,No,0,0
+CUST-11302,29,Month-to-Month,68.14,1963.29,44.7,2,Credit Card,Yes,Yes,0,1
+CUST-11303,51,Month-to-Month,70.24,3758.32,53.3,2,Electronic Check,Yes,No,1,1
+CUST-11304,65,Two Year,63.8,3923.51,24.1,2,Credit Card,Yes,Yes,0,0
+CUST-11305,44,Month-to-Month,82.97,3608.62,26.6,0,Electronic Check,No,Yes,1,1
+CUST-11306,49,Month-to-Month,66.9,3388.37,42.4,1,Bank Transfer,Yes,Yes,0,1
+CUST-11307,19,Two Year,60.76,1188.22,28.7,0,Credit Card,Yes,No,0,0
+CUST-11308,18,Month-to-Month,65.76,1233.63,72.5,0,Mailed Check,Yes,Yes,0,0
+CUST-11309,30,Month-to-Month,125.0,3857.73,72.3,1,Credit Card,Yes,No,0,1
+CUST-11310,62,Month-to-Month,64.07,4185.46,29.1,2,Credit Card,Yes,Yes,1,0
+CUST-11311,38,Two Year,60.25,2289.02,36.7,2,Bank Transfer,Yes,No,0,1
+CUST-11312,26,Month-to-Month,47.2,1245.5,40.2,1,Credit Card,Yes,Yes,0,0
+CUST-11313,57,Month-to-Month,89.67,5324.45,51.0,0,Mailed Check,Yes,Yes,0,0
+CUST-11314,62,Month-to-Month,100.06,6353.87,61.5,0,Electronic Check,Yes,No,0,0
+CUST-11315,65,Month-to-Month,63.73,3944.63,44.7,1,Mailed Check,No,No,1,0
+CUST-11316,22,Two Year,69.17,1497.45,17.4,0,Bank Transfer,Yes,No,0,0
+CUST-11317,52,Month-to-Month,89.35,4675.52,9.3,1,Mailed Check,No,No,0,1
+CUST-11318,43,Two Year,44.07,1952.93,29.0,2,Credit Card,Yes,No,0,0
+CUST-11319,33,Month-to-Month,71.31,2365.53,57.2,0,Bank Transfer,Yes,No,0,0
+CUST-11320,29,Month-to-Month,79.26,2375.09,41.5,0,Electronic Check,Yes,No,1,1
+CUST-11321,9,Two Year,44.07,412.7,61.2,2,Bank Transfer,Yes,No,0,1
+CUST-11322,20,Month-to-Month,83.15,1616.13,49.2,1,Electronic Check,Yes,No,0,0
+CUST-11323,40,Month-to-Month,63.82,2588.37,70.5,0,Electronic Check,Yes,No,0,1
+CUST-11324,64,Two Year,68.83,4435.31,68.1,2,Credit Card,Yes,No,0,0
+CUST-11325,63,Month-to-Month,111.66,6804.39,81.1,3,Electronic Check,No,No,1,1
+CUST-11326,14,One Year,45.16,631.47,12.7,3,Credit Card,Yes,No,0,0
+CUST-11327,49,Two Year,54.93,2707.26,40.6,3,Bank Transfer,Yes,No,0,0
+CUST-11328,7,Month-to-Month,85.72,622.89,75.5,3,Electronic Check,Yes,No,0,1
+CUST-11329,49,Month-to-Month,80.92,3946.52,54.8,1,Bank Transfer,Yes,No,1,0
+CUST-11330,25,Month-to-Month,77.96,1850.98,59.4,3,Electronic Check,No,No,1,0
+CUST-11331,33,Month-to-Month,92.15,3036.31,25.5,2,Bank Transfer,Yes,No,0,1
+CUST-11332,52,Month-to-Month,88.94,4812.44,90.5,0,Bank Transfer,Yes,No,0,0
+CUST-11333,31,One Year,55.39,1731.77,24.6,2,Credit Card,Yes,No,0,0
+CUST-11334,59,Month-to-Month,63.51,3665.64,5.0,1,Bank Transfer,Yes,Yes,0,1
+CUST-11335,39,One Year,53.16,2177.97,32.6,2,Mailed Check,No,No,0,1
+CUST-11336,72,Month-to-Month,74.79,5162.37,5.0,0,Bank Transfer,Yes,Yes,0,0
+CUST-11337,46,Month-to-Month,70.45,3173.38,24.0,0,Credit Card,No,Yes,1,0
+CUST-11338,22,Month-to-Month,124.22,2712.22,115.6,6,Credit Card,Yes,No,0,1
+CUST-11339,56,One Year,66.25,3815.95,36.6,1,Bank Transfer,No,No,0,0
+CUST-11340,30,Month-to-Month,93.25,,25.1,3,Electronic Check,Yes,No,0,0
+CUST-11341,39,Month-to-Month,60.47,2233.4,42.7,1,Bank Transfer,Yes,Yes,0,0
+CUST-11342,10,Two Year,44.51,460.7,18.6,2,Electronic Check,No,No,0,0
+CUST-11343,9,One Year,54.43,502.83,57.3,1,Bank Transfer,Yes,No,0,0
+CUST-11344,42,Month-to-Month,58.68,2581.28,23.7,2,Electronic Check,Yes,No,1,0
+CUST-11345,14,Two Year,52.08,764.16,44.6,2,Electronic Check,No,No,0,0
+CUST-11346,72,Month-to-Month,75.68,5630.43,24.5,1,Mailed Check,Yes,Yes,1,0
+CUST-11347,62,Month-to-Month,60.75,3626.48,94.2,0,Mailed Check,No,Yes,0,0
+CUST-11348,51,Month-to-Month,91.91,4582.71,63.2,0,Mailed Check,No,Yes,0,0
+CUST-11349,53,Month-to-Month,66.38,3702.34,41.3,0,Mailed Check,No,Yes,0,0
+CUST-11350,43,Month-to-Month,87.77,3818.57,45.9,1,Credit Card,No,Yes,1,0
+CUST-11351,5,One Year,75.34,378.45,36.3,2,Electronic Check,Yes,Yes,0,1
+CUST-11352,29,Month-to-Month,43.48,1323.82,21.0,1,Electronic Check,Yes,Yes,0,0
+CUST-11353,36,Two Year,57.66,2168.97,25.4,2,Credit Card,Yes,Yes,0,0
+CUST-11354,66,Two Year,61.07,4140.65,75.9,4,Electronic Check,Yes,Yes,0,0
+CUST-11355,16,One Year,61.36,1026.79,31.4,0,Mailed Check,No,No,0,0
+CUST-11356,36,One Year,31.87,1094.15,5.0,1,Electronic Check,Yes,Yes,0,1
+CUST-11357,25,One Year,58.02,1495.33,18.0,0,Electronic Check,Yes,No,0,0
+CUST-11358,10,Two Year,47.44,500.91,56.2,0,Electronic Check,Yes,Yes,1,0
+CUST-11359,8,Month-to-Month,65.45,495.26,38.9,1,Electronic Check,Yes,Yes,0,0
+CUST-11360,27,Month-to-Month,48.67,1270.42,35.4,1,Electronic Check,No,Yes,0,0
+CUST-11361,6,Month-to-Month,112.72,700.18,83.8,2,Bank Transfer,Yes,No,0,1
+CUST-11362,5,One Year,44.65,223.79,21.1,1,Electronic Check,Yes,Yes,0,0
+CUST-11363,26,Month-to-Month,72.47,1790.75,59.0,3,Credit Card,No,No,1,0
+CUST-11364,15,One Year,83.53,1218.06,36.9,1,Mailed Check,No,Yes,0,1
+CUST-11365,40,Month-to-Month,88.79,3476.62,63.6,2,Credit Card,Yes,No,0,1
+CUST-11366,2,Two Year,60.68,118.75,34.4,0,Bank Transfer,No,Yes,1,0
+CUST-11367,22,Month-to-Month,61.12,1405.58,37.6,0,Credit Card,Yes,Yes,0,0
+CUST-11368,33,Month-to-Month,70.14,2359.63,62.0,0,Electronic Check,No,No,0,0
+CUST-11369,70,Month-to-Month,71.92,5176.32,61.1,1,Electronic Check,Yes,Yes,0,0
+CUST-11370,46,Month-to-Month,89.48,3875.82,49.0,1,Mailed Check,Yes,Yes,0,0
+CUST-11371,64,Month-to-Month,54.97,3487.48,30.8,0,Credit Card,No,No,0,0
+CUST-11372,25,Month-to-Month,112.33,2746.86,92.3,1,Electronic Check,Yes,Yes,0,1
+CUST-11373,33,Month-to-Month,62.33,2143.75,54.6,1,Credit Card,Yes,Yes,0,1
+CUST-11374,31,Month-to-Month,75.84,2479.09,39.7,0,Bank Transfer,Yes,No,0,0
+CUST-11375,64,Month-to-Month,55.12,3495.23,27.2,0,Bank Transfer,Yes,Yes,1,1
+CUST-11376,70,Month-to-Month,52.63,3893.24,59.9,2,Credit Card,Yes,No,0,0
+CUST-11377,70,Month-to-Month,60.26,3972.38,,0,Mailed Check,Yes,No,0,0
+CUST-11378,55,Month-to-Month,58.53,3151.83,38.2,2,Bank Transfer,Yes,No,0,0
+CUST-11379,37,Month-to-Month,68.54,2619.65,47.3,0,Bank Transfer,No,Yes,0,0
+CUST-11380,39,Month-to-Month,58.38,2238.6,48.2,1,Electronic Check,No,No,0,0
+CUST-11381,71,Month-to-Month,88.52,6602.41,50.8,1,Electronic Check,Yes,No,0,0
+CUST-11382,21,One Year,36.04,731.27,57.7,0,Mailed Check,Yes,Yes,1,0
+CUST-11383,25,Two Year,61.63,1595.42,67.8,1,Credit Card,Yes,No,0,1
+CUST-11384,65,Two Year,49.54,3104.83,49.0,1,Credit Card,Yes,No,1,0
+CUST-11385,28,Month-to-Month,93.87,2532.83,81.3,3,Credit Card,No,No,0,1
+CUST-11386,17,One Year,95.72,1616.65,54.7,1,Electronic Check,Yes,Yes,0,0
+CUST-11387,41,Month-to-Month,74.21,3205.06,60.8,3,Bank Transfer,Yes,Yes,0,0
+CUST-11388,24,One Year,100.39,2434.07,76.2,3,Electronic Check,Yes,No,0,1
+CUST-11389,65,One Year,60.27,3981.03,62.5,5,Bank Transfer,Yes,No,0,0
+CUST-11390,66,Two Year,68.28,4241.35,63.2,0,Credit Card,No,Yes,0,0
+CUST-11391,23,Two Year,38.03,828.15,46.9,0,Electronic Check,No,Yes,0,0
+CUST-11392,39,Month-to-Month,85.55,3163.06,90.1,1,Electronic Check,Yes,No,0,0
+CUST-11393,71,One Year,64.66,4766.95,32.8,3,Bank Transfer,Yes,Yes,0,0
+CUST-11394,54,Two Year,60.37,3157.04,39.0,1,Electronic Check,No,Yes,0,0
+CUST-11395,16,Month-to-Month,61.14,958.15,38.1,3,Electronic Check,Yes,No,0,1
+CUST-11396,43,Two Year,38.92,1695.64,27.3,0,Bank Transfer,No,Yes,0,0
+CUST-11397,45,Month-to-Month,84.29,3831.26,10.7,1,Credit Card,No,Yes,0,0
+CUST-11398,48,Two Year,45.83,2176.22,64.5,1,Credit Card,Yes,Yes,0,0
+CUST-11399,2,One Year,82.79,155.73,29.5,4,Electronic Check,No,No,1,1
+CUST-11400,22,Month-to-Month,98.51,2154.11,58.9,0,Mailed Check,Yes,Yes,0,1
+CUST-11401,62,One Year,53.74,3427.39,11.4,2,Electronic Check,No,No,0,0
+CUST-11402,18,Month-to-Month,88.08,1535.07,64.2,0,Electronic Check,Yes,No,0,0
+CUST-11403,22,One Year,64.72,1459.44,27.9,1,Electronic Check,Yes,No,0,1
+CUST-11404,24,Two Year,67.53,1526.42,21.9,2,Electronic Check,Yes,No,1,1
+CUST-11405,13,One Year,65.58,894.28,47.8,5,Electronic Check,Yes,No,0,1
+CUST-11406,12,Two Year,44.56,563.6,22.6,2,Electronic Check,Yes,Yes,1,0
+CUST-11407,25,Month-to-Month,83.28,1957.69,38.7,3,Electronic Check,Yes,No,1,1
+CUST-11408,63,Month-to-Month,80.72,5059.62,52.7,0,Credit Card,Yes,No,0,0
+CUST-11409,1,Month-to-Month,78.29,77.48,64.4,2,Mailed Check,Yes,No,0,1
+CUST-11410,21,Month-to-Month,107.32,2346.18,42.2,2,Electronic Check,Yes,No,0,1
+CUST-11411,5,Month-to-Month,50.19,252.18,18.7,1,Electronic Check,No,Yes,0,1
+CUST-11412,41,Month-to-Month,109.09,4532.46,59.7,1,Mailed Check,No,No,0,0
+CUST-11413,19,Month-to-Month,72.65,1331.07,57.2,1,Mailed Check,Yes,Yes,0,1
+CUST-11414,58,Month-to-Month,50.69,2790.81,68.0,2,Bank Transfer,Yes,No,0,1
+CUST-11415,43,Two Year,69.01,3035.92,23.7,2,Electronic Check,No,Yes,0,0
+CUST-11416,57,Month-to-Month,46.29,2676.74,30.8,5,Credit Card,No,No,0,0
+CUST-11417,46,Two Year,51.01,2440.04,62.4,0,Electronic Check,Yes,No,0,0
+CUST-11418,32,Month-to-Month,57.31,1909.77,80.5,2,Electronic Check,No,No,1,1
+CUST-11419,62,Month-to-Month,79.04,4977.54,28.8,1,Credit Card,Yes,Yes,0,0
+CUST-11420,35,Month-to-Month,96.42,3390.23,40.0,2,Credit Card,Yes,No,0,1
+CUST-11421,69,Month-to-Month,63.9,4628.15,51.0,2,Credit Card,No,Yes,1,0
+CUST-11422,72,Month-to-Month,71.17,5309.49,34.4,2,Credit Card,No,Yes,0,0
+CUST-11423,43,Month-to-Month,52.54,2362.9,24.2,1,Electronic Check,No,No,0,1
+CUST-11424,49,Month-to-Month,69.01,3582.69,50.0,2,Electronic Check,Yes,No,0,0
+CUST-11425,19,Month-to-Month,122.33,2297.36,94.8,4,Bank Transfer,Yes,No,0,1
+CUST-11426,59,One Year,64.45,3901.54,17.4,0,Mailed Check,Yes,Yes,1,0
+CUST-11427,49,Month-to-Month,71.23,3569.04,75.9,2,Electronic Check,Yes,No,0,0
+CUST-11428,65,Two Year,41.76,2608.26,,1,Credit Card,Yes,No,0,0
+CUST-11429,20,Month-to-Month,75.23,1529.25,54.2,1,Electronic Check,Yes,Yes,0,0
+CUST-11430,57,Two Year,62.69,,74.8,1,Electronic Check,Yes,No,0,0
+CUST-11431,34,Two Year,39.97,1350.93,41.5,1,Bank Transfer,No,No,0,0
+CUST-11432,14,Two Year,54.64,735.6,34.2,2,Electronic Check,Yes,No,0,1
+CUST-11433,13,Two Year,71.97,963.09,60.6,2,Credit Card,Yes,No,0,0
+CUST-11434,41,Month-to-Month,58.75,2465.96,38.1,0,Credit Card,No,No,0,0
+CUST-11435,24,One Year,68.5,1650.37,55.4,2,Electronic Check,Yes,Yes,0,0
+CUST-11436,8,Month-to-Month,54.96,421.57,36.1,1,Electronic Check,No,Yes,1,0
+CUST-11437,31,Two Year,90.0,2809.04,69.7,0,Electronic Check,Yes,No,0,0
+CUST-11438,48,One Year,92.15,4210.96,25.4,0,Mailed Check,Yes,No,0,0
+CUST-11439,23,Month-to-Month,43.1,972.19,15.8,1,Credit Card,No,No,0,0
+CUST-11440,69,Two Year,61.9,4205.68,14.5,1,Credit Card,Yes,No,0,0
+CUST-11441,57,Month-to-Month,45.67,2722.97,35.9,0,Electronic Check,Yes,No,0,0
+CUST-11442,37,One Year,72.44,2653.12,15.8,0,Credit Card,No,Yes,1,0
+CUST-11443,68,One Year,90.29,6212.27,38.8,2,Electronic Check,Yes,No,0,0
+CUST-11444,32,Month-to-Month,109.32,3655.57,37.1,2,Credit Card,No,No,1,0
+CUST-11445,11,One Year,60.26,,71.7,2,Bank Transfer,No,No,1,0
+CUST-11446,3,Two Year,57.63,180.85,21.4,1,Credit Card,No,Yes,0,0
+CUST-11447,68,Month-to-Month,39.63,2577.28,9.1,0,Electronic Check,Yes,Yes,0,0
+CUST-11448,70,Month-to-Month,62.41,4297.84,47.8,0,Electronic Check,Yes,Yes,0,0
+CUST-11449,54,Month-to-Month,54.02,2775.21,73.6,2,Electronic Check,No,No,0,0
+CUST-11450,8,One Year,74.74,602.29,44.8,0,Credit Card,Yes,No,0,1
+CUST-11451,22,Month-to-Month,75.81,1759.34,46.8,0,Mailed Check,Yes,Yes,0,1
+CUST-11452,3,Two Year,48.58,148.48,63.8,1,Electronic Check,Yes,No,1,1
+CUST-11453,4,Two Year,50.71,205.91,56.3,6,Credit Card,Yes,No,0,0
+CUST-11454,18,Month-to-Month,72.77,1274.99,55.0,0,Bank Transfer,Yes,Yes,0,0
+CUST-11455,42,Month-to-Month,75.41,3331.07,35.7,1,Electronic Check,Yes,No,0,1
+CUST-11456,5,One Year,69.02,343.92,54.3,2,Electronic Check,Yes,No,0,1
+CUST-11457,71,One Year,70.69,4878.66,18.5,2,Electronic Check,Yes,Yes,0,0
+CUST-11458,33,Month-to-Month,56.97,,28.5,1,Bank Transfer,No,No,0,0
+CUST-11459,19,Month-to-Month,105.21,1980.55,86.5,1,Credit Card,Yes,No,0,0
+CUST-11460,38,Month-to-Month,70.73,2646.29,71.8,1,Bank Transfer,Yes,Yes,1,0
+CUST-11461,57,Two Year,54.9,2954.67,49.0,0,Mailed Check,Yes,Yes,0,0
+CUST-11462,23,Month-to-Month,25.07,554.35,5.0,2,Bank Transfer,Yes,No,1,0
+CUST-11463,4,Two Year,54.69,226.88,16.0,1,Mailed Check,No,Yes,0,0
+CUST-11464,4,Month-to-Month,77.82,310.63,34.6,1,Bank Transfer,No,No,0,0
+CUST-11465,62,Two Year,55.28,3614.44,36.9,2,Mailed Check,Yes,No,0,0
+CUST-11466,9,Month-to-Month,68.75,587.85,20.1,3,Bank Transfer,Yes,No,0,1
+CUST-11467,46,Month-to-Month,65.65,3061.92,39.1,0,Bank Transfer,Yes,No,1,0
+CUST-11468,28,Two Year,82.06,2358.33,85.1,5,Bank Transfer,Yes,No,0,1
+CUST-11469,56,Two Year,41.31,2347.0,43.5,3,Mailed Check,Yes,No,0,0
+CUST-11470,5,Month-to-Month,87.5,439.07,56.0,1,Credit Card,Yes,No,0,1
+CUST-11471,65,Month-to-Month,71.84,4713.47,25.8,2,Bank Transfer,Yes,Yes,0,1
+CUST-11472,51,Month-to-Month,93.08,4855.06,20.8,0,Credit Card,Yes,Yes,0,0
+CUST-11473,33,Month-to-Month,74.58,2568.43,22.5,1,Mailed Check,Yes,Yes,0,1
+CUST-11474,15,Month-to-Month,66.92,984.09,10.8,1,Credit Card,Yes,Yes,1,0
+CUST-11475,71,Two Year,64.86,4582.76,45.2,1,Bank Transfer,Yes,No,0,0
+CUST-11476,22,Month-to-Month,51.53,1152.15,46.7,2,Bank Transfer,Yes,Yes,0,0
+CUST-11477,36,One Year,49.26,1733.82,18.9,2,Mailed Check,Yes,Yes,0,0
+CUST-11478,29,Month-to-Month,48.24,1345.04,40.8,0,Electronic Check,Yes,Yes,0,1
+CUST-11479,17,Month-to-Month,57.5,1032.18,70.5,3,Bank Transfer,Yes,No,1,1
+CUST-11480,30,One Year,105.84,3058.88,97.2,5,Bank Transfer,Yes,No,0,0
+CUST-11481,11,Month-to-Month,72.85,775.65,61.9,2,Mailed Check,No,No,0,1
+CUST-11482,1,One Year,86.92,88.16,47.9,2,Mailed Check,No,No,0,0
+CUST-11483,21,Month-to-Month,73.89,1472.99,61.6,3,Credit Card,Yes,No,1,1
+CUST-11484,9,Two Year,60.72,515.92,69.3,3,Credit Card,Yes,No,0,0
+CUST-11485,30,One Year,62.08,1764.96,5.0,0,Electronic Check,No,Yes,1,1
+CUST-11486,63,Two Year,57.52,3459.94,70.8,1,Mailed Check,No,No,0,0
+CUST-11487,12,Month-to-Month,62.23,,31.9,1,Electronic Check,Yes,Yes,1,1
+CUST-11488,1,Month-to-Month,64.7,67.26,32.9,2,Bank Transfer,Yes,No,0,0
+CUST-11489,8,Month-to-Month,76.01,596.55,40.5,0,Bank Transfer,Yes,No,0,1
+CUST-11490,37,One Year,67.81,2487.15,51.1,1,Credit Card,Yes,Yes,0,0
+CUST-11491,20,Month-to-Month,65.95,1334.87,21.9,4,Electronic Check,Yes,No,0,1
+CUST-11492,36,Month-to-Month,93.73,3294.17,48.1,2,Electronic Check,Yes,Yes,1,0
+CUST-11493,3,Month-to-Month,94.47,281.12,64.6,3,Mailed Check,Yes,Yes,1,1
+CUST-11494,24,Month-to-Month,46.36,1097.46,41.6,1,Credit Card,Yes,Yes,0,0
+CUST-11495,30,Month-to-Month,61.27,1803.22,50.1,0,Electronic Check,Yes,Yes,1,0
+CUST-11496,32,Month-to-Month,67.65,2135.81,38.2,1,Bank Transfer,No,Yes,0,0
+CUST-11497,40,Month-to-Month,86.78,3267.56,65.2,1,Electronic Check,Yes,No,0,1
+CUST-11498,57,One Year,55.0,3280.31,,6,Mailed Check,Yes,No,0,0
+CUST-11499,34,Month-to-Month,124.64,4480.51,84.6,4,Electronic Check,Yes,No,0,1
+CUST-11500,61,Month-to-Month,67.62,4304.25,53.2,2,Electronic Check,No,No,0,1
